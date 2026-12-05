@@ -1,0 +1,4830 @@
+{
+ "sda5789eeb1": {
+  "id": "sda5789eeb1",
+  "first_seen": "2026-10-29T19:24:53Z",
+  "last_seen": "2026-11-01T00:27:00Z",
+  "event_ids": [
+   "ef35e688a22",
+   "e082b370ac2",
+   "e83a058ad9e",
+   "efa02a29a21"
+  ],
+  "title": "California real-estate executive sentenced for hiding debt while soliciting investments",
+  "keywords": [
+   "defrauding",
+   "jails",
+   "buyer",
+   "elderly"
+  ],
+  "outlet_count": 2,
+  "summary": null
+ },
+ "s33e1db2ca6": {
+  "id": "s33e1db2ca6",
+  "first_seen": "2026-10-29T21:47:57Z",
+  "last_seen": "2026-11-01T00:17:05Z",
+  "event_ids": [
+   "eed972396c3",
+   "e367d663797"
+  ],
+  "title": "No more washing up: How Airbnb's new house rules have divided hosts and guests",
+  "keywords": [
+   "Airbnb",
+   "guests",
+   "logged-in-only",
+   "washing"
+  ],
+  "outlet_count": 2,
+  "summary": null
+ },
+ "s73c0787fb6": {
+  "id": "s73c0787fb6",
+  "first_seen": "2026-10-30T10:06:27Z",
+  "last_seen": "2026-11-01T00:59:07Z",
+  "event_ids": [
+   "e67d694ac2d",
+   "ecdc031f185",
+   "ee457171f9e"
+  ],
+  "title": "Woman arrested for threatening to shoot Trump at Florida rally",
+  "keywords": [
+   "shoot",
+   "campaigning",
+   "threatening",
+   "races"
+  ],
+  "outlet_count": 3,
+  "summary": null
+ },
+ "s7f0a3dff96": {
+  "id": "s7f0a3dff96",
+  "first_seen": "2026-10-31T00:04:51Z",
+  "last_seen": "2026-11-01T02:13:34Z",
+  "event_ids": [
+   "e30cafc553d",
+   "e422573065c"
+  ],
+  "title": "From fridges to nuclear power plants, hackers are gaining control",
+  "keywords": [
+   "Austin",
+   "decades-old",
+   "fridges",
+   "lid"
+  ],
+  "outlet_count": 2,
+  "summary": null
+ },
+ "s875c9a1f99": {
+  "id": "s875c9a1f99",
+  "first_seen": "2026-10-31T07:30:00Z",
+  "last_seen": "2026-11-01T02:00:00Z",
+  "event_ids": [
+   "eb997c6ad07",
+   "e63b222af7c"
+  ],
+  "title": "How chefs Kevin Uy and Gabriel Ong steered FLOW to one Michelin star",
+  "keywords": [
+   "Michelin",
+   "Boutwood",
+   "chefs",
+   "consistency"
+  ],
+  "outlet_count": 1,
+  "summary": null
+ },
+ "s3b62dd14d7": {
+  "id": "s3b62dd14d7",
+  "first_seen": "2026-10-31T08:56:09Z",
+  "last_seen": "2026-11-01T01:15:00Z",
+  "event_ids": [
+   "ed131c96b9a",
+   "e5edcf381c6",
+   "ee973b1a391"
+  ],
+  "title": "Former island residents fly near Northern Territories for memorial",
+  "keywords": [
+   "fly",
+   "I've",
+   "Territories",
+   "transit"
+  ],
+  "outlet_count": 3,
+  "summary": null
+ },
+ "se03cb5d39a": {
+  "id": "se03cb5d39a",
+  "first_seen": "2026-10-28T18:32:38Z",
+  "last_seen": "2026-11-01T06:35:37Z",
+  "event_ids": [
+   "ec7abeb51bb",
+   "e939147bf27"
+  ],
+  "title": "'Rok' solid recognition for Slovenian space scientist",
+  "keywords": [
+   "genius",
+   "Elon",
+   "Starlink",
+   "Putin"
+  ],
+  "outlet_count": 3,
+  "summary": null
+ },
+ "s3a8c71d88c": {
+  "id": "s3a8c71d88c",
+  "first_seen": "2026-10-28T21:18:10Z",
+  "last_seen": "2026-11-01T19:23:37Z",
+  "event_ids": [
+   "e082b5d7c5b",
+   "e02534847c6",
+   "e26640c4ffb"
+  ],
+  "title": "'Largest mass mortality' of sharks and rays recorded, expert says",
+  "keywords": [
+   "Aquarium",
+   "dispel",
+   "Leopard",
+   "Mauling"
+  ],
+  "outlet_count": 3,
+  "summary": null
+ },
+ "s0f6ba7b2b9": {
+  "id": "s0f6ba7b2b9",
+  "first_seen": "2026-10-29T15:26:15Z",
+  "last_seen": "2026-11-01T02:30:03Z",
+  "event_ids": [
+   "eab7251a7d5",
+   "e73411b4dea",
+   "ef2cf8d54fc",
+   "ebecbe4e390"
+  ],
+  "title": "Turkiye’s Erdogan urges Russia and Ukraine to stop Black Sea attacks",
+  "keywords": [
+   "Black",
+   "Erdogan",
+   "Sea",
+   "Greek"
+  ],
+  "outlet_count": 3,
+  "summary": null
+ },
+ "s54938f665d": {
+  "id": "s54938f665d",
+  "first_seen": "2026-10-29T15:34:26Z",
+  "last_seen": "2026-11-01T19:40:02Z",
+  "event_ids": [
+   "e78877130cf",
+   "e996dcfd5b7",
+   "eeb60f75042",
+   "e4884cd1cf3"
+  ],
+  "title": "Okorocha chasing shadows, Uzodimma says, vows to appeal court judgement",
+  "keywords": [
+   "Uzodimma",
+   "Judgement",
+   "Okorocha",
+   "Senatorial"
+  ],
+  "outlet_count": 2,
+  "summary": null
+ },
+ "s1f83e2cb8c": {
+  "id": "s1f83e2cb8c",
+  "first_seen": "2026-10-29T16:59:11Z",
+  "last_seen": "2026-11-01T13:12:49Z",
+  "event_ids": [
+   "e0e9098e4a2",
+   "eebdf0e81e0",
+   "e46be8afafd",
+   "ed93423d935"
+  ],
+  "title": "A cupboard buried when Mount Vesuvius destroyed Pompeii in AD 79 has yielded 38 bronze coins and at least 24 tiny childhood charms; archaeologists say the objects reveal glimpses of a family's lost everyday life",
+  "keywords": [
+   "Pompeii",
+   "cupboard",
+   "Vesuvius",
+   "life"
+  ],
+  "outlet_count": 4,
+  "summary": null
+ },
+ "sfabda1468b": {
+  "id": "sfabda1468b",
+  "first_seen": "2026-10-29T19:30:00Z",
+  "last_seen": "2026-11-01T11:31:00Z",
+  "event_ids": [
+   "e53079ea74d",
+   "e715bba0e4e",
+   "ec245e64d13",
+   "e3e4e8a98d6"
+  ],
+  "title": "NETTING THE GAINS: Netball SA’s new broom cleans up the previously unstable body",
+  "keywords": [
+   "beauty",
+   "appetite",
+   "BELL",
+   "cannabis"
+  ],
+  "outlet_count": 2,
+  "summary": null
+ },
+ "sd08a510a8a": {
+  "id": "sd08a510a8a",
+  "first_seen": "2026-10-29T23:19:24Z",
+  "last_seen": "2026-11-01T04:54:03Z",
+  "event_ids": [
+   "e03e19c7ab9",
+   "edbca52d395",
+   "e1f21e0b5a9"
+  ],
+  "title": "Agony and ecstasy for Australian duo in WNBA Finals game seven",
+  "keywords": [
+   "Finals",
+   "WNBA",
+   "Agony",
+   "decider"
+  ],
+  "outlet_count": 1,
+  "summary": null
+ },
+ "sb2270b5fa8": {
+  "id": "sb2270b5fa8",
+  "first_seen": "2026-10-30T02:20:58Z",
+  "last_seen": "2026-11-01T18:22:28Z",
+  "event_ids": [
+   "e7e3b5dd830",
+   "e2fe350f8e0"
+  ],
+  "title": "Southern Tasmania's only homeless outreach service at maximum capacity",
+  "keywords": [
+   "maximum",
+   "homeless",
+   "Tasmania",
+   "blood"
+  ],
+  "outlet_count": 1,
+  "summary": null
+ },
+ "sd592aaca6e": {
+  "id": "sd592aaca6e",
+  "first_seen": "2026-10-30T06:24:00Z",
+  "last_seen": "2026-11-01T13:37:10Z",
+  "event_ids": [
+   "ed10dbd4679",
+   "ed022e286c1",
+   "e7eba885b10",
+   "eb9e2465e68"
+  ],
+  "title": "Pakistan gas crisis: Families return to firewood as LPG prices soar ahead of winter",
+  "keywords": [
+   "LPG",
+   "Aramco",
+   "beverage",
+   "Commercial"
+  ],
+  "outlet_count": 3,
+  "summary": null
+ },
+ "sb9c5800a88": {
+  "id": "sb9c5800a88",
+  "first_seen": "2026-10-30T06:56:18Z",
+  "last_seen": "2026-11-01T18:14:06Z",
+  "event_ids": [
+   "e5f59d54422",
+   "e11ce493028",
+   "ebd1e8f75c1"
+  ],
+  "title": "Troubled port: Transnet and foreign operator face scrutiny over backlog at Durban Gateway Terminal",
+  "keywords": [
+   "Check-in",
+   "Incheon",
+   "airport",
+   "backlog"
+  ],
+  "outlet_count": 3,
+  "summary": null
+ },
+ "sd491f36dbe": {
+  "id": "sd491f36dbe",
+  "first_seen": "2026-10-30T07:33:50Z",
+  "last_seen": "2026-11-01T11:38:24Z",
+  "event_ids": [
+   "e3c8a6911eb",
+   "e698f90fd6a",
+   "e53a9a369af"
+  ],
+  "title": "Indian opposition parties stage mega rally seeking election chief’s resignation",
+  "keywords": [
+   "resignation",
+   "impeachment",
+   "mock",
+   "opposition"
+  ],
+  "outlet_count": 8,
+  "summary": null
+ },
+ "se5ef304d59": {
+  "id": "se5ef304d59",
+  "first_seen": "2026-10-30T09:00:43Z",
+  "last_seen": "2026-11-01T10:00:27Z",
+  "event_ids": [
+   "e9aa81ead0e",
+   "e075c5d3261"
+  ],
+  "title": "Swarms of Butterflies Land at New York’s Natural History Museum",
+  "keywords": [
+   "Bachelorette",
+   "Butterflies",
+   "Stargazing",
+   "Swarms"
+  ],
+  "outlet_count": 1,
+  "summary": null
+ },
+ "s79f1b4841e": {
+  "id": "s79f1b4841e",
+  "first_seen": "2026-10-30T10:30:00Z",
+  "last_seen": "2026-11-01T19:51:07Z",
+  "event_ids": [
+   "e7b3c719923",
+   "ed4b43fd347",
+   "e81c4c65afd"
+  ],
+  "title": "£5 ivory chess piece found in family drawer sells for £735,000 after 55 years",
+  "keywords": [
+   "sells",
+   "Artworks",
+   "chess",
+   "drawer"
+  ],
+  "outlet_count": 1,
+  "summary": null
+ },
+ "sf690956ed2": {
+  "id": "sf690956ed2",
+  "first_seen": "2026-10-30T14:47:21Z",
+  "last_seen": "2026-11-01T04:40:49Z",
+  "event_ids": [
+   "e837614feff",
+   "e418a1902ed"
+  ],
+  "title": "Suspended Powerhouse CEO denies wrongdoing as 14 disclosures revealed",
+  "keywords": [
+   "clarifies",
+   "disclosures",
+   "entire",
+   "often"
+  ],
+  "outlet_count": 2,
+  "summary": null
+ },
+ "s06ad7c12ad": {
+  "id": "s06ad7c12ad",
+  "first_seen": "2026-10-30T16:03:40Z",
+  "last_seen": "2026-11-01T10:38:06Z",
+  "event_ids": [
+   "ecd858a2366",
+   "ec77fa285a5",
+   "e6d924b9693"
+  ],
+  "title": "Safari West's 400-acre wildlife preserve enters a new nonprofit era after decades of conservation",
+  "keywords": [
+   "acres",
+   "forest",
+   "explorer",
+   "nonprofit"
+  ],
+  "outlet_count": 1,
+  "summary": null
+ },
+ "s7d9ad848da": {
+  "id": "s7d9ad848da",
+  "first_seen": "2026-10-31T00:28:09Z",
+  "last_seen": "2026-11-01T03:01:20Z",
+  "event_ids": [
+   "e839162d98f",
+   "e4a171d16cf"
+  ],
+  "title": "Fremantle's $596m bridge opens four months ahead of schedule",
+  "keywords": [
+   "Fremantle",
+   "bridge",
+   "schedule",
+   "Walyalup"
+  ],
+  "outlet_count": 1,
+  "summary": null
+ },
+ "sb11561919b": {
+  "id": "sb11561919b",
+  "first_seen": "2026-10-31T02:34:29Z",
+  "last_seen": "2026-11-01T12:59:15Z",
+  "event_ids": [
+   "e342bc6b7ec",
+   "ed806d94ced"
+  ],
+  "title": "2 Air Force training aircraft collide mid-air in Sept.; no casualties reported",
+  "keywords": [
+   "airstrip",
+   "casualties",
+   "mid-air",
+   "Nullarbor"
+  ],
+  "outlet_count": 2,
+  "summary": null
+ },
+ "sd53664cee2": {
+  "id": "sd53664cee2",
+  "first_seen": "2026-10-31T04:31:03Z",
+  "last_seen": "2026-11-01T18:25:00Z",
+  "event_ids": [
+   "ee52b255016",
+   "e9f34b15711",
+   "ec90f8d7fe0"
+  ],
+  "title": "Florida has allocated $3 million to acquire a 642-acre property along the Suwannee River; officials say ending its current land use could save 159,000 gallons of water daily and reduce nutrient inputs",
+  "keywords": [
+   "river",
+   "allocated",
+   "artificial",
+   "concrete"
+  ],
+  "outlet_count": 1,
+  "summary": null
+ },
+ "s381cbf93eb": {
+  "id": "s381cbf93eb",
+  "first_seen": "2026-10-31T08:30:00Z",
+  "last_seen": "2026-11-01T05:29:48Z",
+  "event_ids": [
+   "e47f5e811dd",
+   "e9650438258",
+   "e3397310ec7"
+  ],
+  "title": "Texas Supreme Court Blocks Neighbours’ Broad Demand to Inspect Woman’s 14-Acre Homestead",
+  "keywords": [
+   "Acre",
+   "hunting",
+   "Ranchers",
+   "Removals"
+  ],
+  "outlet_count": 1,
+  "summary": null
+ },
+ "s2e65453c12": {
+  "id": "s2e65453c12",
+  "first_seen": "2026-10-31T08:33:34Z",
+  "last_seen": "2026-11-01T09:30:11Z",
+  "event_ids": [
+   "e086c38123c",
+   "eb6a91c4c40"
+  ],
+  "title": "Mine rescue teams compete underground in biggest competition in a decade",
+  "keywords": [
+   "amputee",
+   "athletes",
+   "compete",
+   "competition"
+  ],
+  "outlet_count": 2,
+  "summary": null
+ },
+ "sb398fe2413": {
+  "id": "sb398fe2413",
+  "first_seen": "2026-10-31T12:58:28Z",
+  "last_seen": "2026-11-01T13:00:00Z",
+  "event_ids": [
+   "ee414abf230",
+   "edab9f3a07a"
+  ],
+  "title": "Ethnic Germans in Kazakhstan face legacy of the Soviet Union",
+  "keywords": [
+   "Norway-Russia",
+   "Sámi",
+   "Soviet",
+   "Ethnic"
+  ],
+  "outlet_count": 2,
+  "summary": null
+ },
+ "s0f10ce9457": {
+  "id": "s0f10ce9457",
+  "first_seen": "2026-10-31T13:00:06Z",
+  "last_seen": "2026-11-01T10:00:17Z",
+  "event_ids": [
+   "e4ff29e6202",
+   "e08e453c0b8"
+  ],
+  "title": "At 97, China’s first female conductor still performs in public, wowing audiences",
+  "keywords": [
+   "conductor",
+   "Liyuan",
+   "Peng",
+   "wowing"
+  ],
+  "outlet_count": 1,
+  "summary": null
+ },
+ "sc9483c6299": {
+  "id": "sc9483c6299",
+  "first_seen": "2026-10-31T20:27:22Z",
+  "last_seen": "2026-11-01T05:51:40Z",
+  "event_ids": [
+   "e815f17857b",
+   "efc53c33097"
+  ],
+  "title": "Suns miss top four by a whisker despite win over Giants",
+  "keywords": [
+   "Suns",
+   "roster",
+   "whisker",
+   "started"
+  ],
+  "outlet_count": 1,
+  "summary": null
+ },
+ "s47816d04cd": {
+  "id": "s47816d04cd",
+  "first_seen": "2026-10-31T20:32:40Z",
+  "last_seen": "2026-11-01T10:03:06Z",
+  "event_ids": [
+   "ed70d21b4aa",
+   "e09a884d142"
+  ],
+  "title": "HEART FOR ART: Award-winning artist Annette Kamfer paints her way back after Parkinson’s diagnosis",
+  "keywords": [
+   "artist",
+   "Annette",
+   "Award-winning",
+   "captured"
+  ],
+  "outlet_count": 2,
+  "summary": null
+ },
+ "s1b6730fd60": {
+  "id": "s1b6730fd60",
+  "first_seen": "2026-10-31T22:30:00Z",
+  "last_seen": "2026-11-01T11:42:03Z",
+  "event_ids": [
+   "e83661d6b7c",
+   "e3ec653b7ef"
+  ],
+  "title": "Maya Jama donates £83,500 to charity after losing Celebrity Traitors, matching her potential prize money",
+  "keywords": [
+   "contestant",
+   "falcon",
+   "Jama",
+   "matching"
+  ],
+  "outlet_count": 1,
+  "summary": null
+ },
+ "sb6d3b49432": {
+  "id": "sb6d3b49432",
+  "first_seen": "2026-10-31T23:52:11Z",
+  "last_seen": "2026-11-01T12:18:26Z",
+  "event_ids": [
+   "ee7b04a96be",
+   "e8ede2fb8ac"
+  ],
+  "title": "Filipino families keep their loved ones close on All Saints' Day",
+  "keywords": [
+   "Saints",
+   "Filipino",
+   "loved",
+   "ones"
+  ],
+  "outlet_count": 3,
+  "summary": null
+ },
+ "s8bff0a2211": {
+  "id": "s8bff0a2211",
+  "first_seen": "2026-11-01T03:28:10Z",
+  "last_seen": "2026-11-01T13:21:00Z",
+  "event_ids": [
+   "efd9454bbc8"
+  ],
+  "title": "Six Indian tourists stranded in Nepal, rescue efforts under way",
+  "keywords": [
+   "Nepal",
+   "tourists",
+   "Shey-Phoksundo",
+   "efforts"
+  ],
+  "outlet_count": 2,
+  "summary": null
+ },
+ "s7d87bbab62": {
+  "id": "s7d87bbab62",
+  "first_seen": "2026-11-01T04:01:15Z",
+  "last_seen": "2026-11-01T10:01:33Z",
+  "event_ids": [
+   "e88676fa30a",
+   "ebc2819607e"
+  ],
+  "title": "These Snakes Cartwheel Out of Dangerous Situations",
+  "keywords": [
+   "Booming",
+   "Catcher",
+   "Snake",
+   "Cartwheel"
+  ],
+  "outlet_count": 1,
+  "summary": null
+ },
+ "s6680f1c3d6": {
+  "id": "s6680f1c3d6",
+  "first_seen": "2026-11-01T07:11:35Z",
+  "last_seen": "2026-11-01T08:17:00Z",
+  "event_ids": [
+   "e8353992e2d",
+   "e884e95a7cb"
+  ],
+  "title": "A feline brother and sister pair who are simply out of this world",
+  "keywords": [
+   "celebrate",
+   "feline",
+   "pair",
+   "Rhino"
+  ],
+  "outlet_count": 2,
+  "summary": null
+ },
+ "s8c9bcf10f9": {
+  "id": "s8c9bcf10f9",
+  "first_seen": "2026-11-01T12:09:00Z",
+  "last_seen": "2026-11-01T14:18:30Z",
+  "event_ids": [
+   "ea233208051",
+   "e8a9965fb53"
+  ],
+  "title": "Five British anti-migrant activists arrested in north of France",
+  "keywords": [
+   "activists",
+   "anti-migrant",
+   "bombs",
+   "tear"
+  ],
+  "outlet_count": 2,
+  "summary": null
+ },
+ "s4a0b4309aa": {
+  "id": "s4a0b4309aa",
+  "first_seen": "2026-10-28T08:07:59Z",
+  "last_seen": "2026-11-02T14:41:41Z",
+  "event_ids": [
+   "ed8612bc931",
+   "e2abb7b0b32",
+   "e607a784c16",
+   "e9d6d4e0f0c"
+  ],
+  "title": "Supreme Court raps Centre for stalling enforcement of Vedanta arbitration awards",
+  "keywords": [
+   "AIFs",
+   "arbitration",
+   "awards",
+   "listing"
+  ],
+  "outlet_count": 1,
+  "summary": null
+ },
+ "s6fe34d98cc": {
+  "id": "s6fe34d98cc",
+  "first_seen": "2026-10-28T20:02:36Z",
+  "last_seen": "2026-11-02T01:44:00Z",
+  "event_ids": [
+   "e73bf1cc94e",
+   "e2856f7529c",
+   "ecd87ae34e7",
+   "e1a9ed5f08a",
+   "e0b07a8e85e",
+   "ec71a8c4c97"
+  ],
+  "title": "India’s protest movements unite in New Delhi to challenge Modi",
+  "keywords": [
+   "Delhi",
+   "movements",
+   "tighten",
+   "unite"
+  ],
+  "outlet_count": 8,
+  "summary": null
+ },
+ "s3124964894": {
+  "id": "s3124964894",
+  "first_seen": "2026-10-29T04:09:55Z",
+  "last_seen": "2026-11-02T13:08:08Z",
+  "event_ids": [
+   "eca0febf3f8",
+   "e19efbe91d4",
+   "e5f5aed18d0",
+   "e3bc66aff59",
+   "e14fc73aa5d",
+   "e5079772415",
+   "e3f0e8963bc"
+  ],
+  "title": "Dozens arrested outside US Embassy in London for supporting proscribed pro-Palestinian group",
+  "keywords": [
+   "Embassy",
+   "London",
+   "pro-Palestinian",
+   "Palestine"
+  ],
+  "outlet_count": 8,
+  "summary": null
+ },
+ "s99e4ef79c1": {
+  "id": "s99e4ef79c1",
+  "first_seen": "2026-10-29T18:10:01Z",
+  "last_seen": "2026-11-02T04:46:47Z",
+  "event_ids": [
+   "e3108cd9b73",
+   "e30227852a8",
+   "ee192d5c4cf"
+  ],
+  "title": "Family, fellow actors bid farewell to iconic actor Choi Bool-am",
+  "keywords": [
+   "Bool-am",
+   "Choi",
+   "actor",
+   "Beloved"
+  ],
+  "outlet_count": 1,
+  "summary": null
+ },
+ "s6bb9ee50ab": {
+  "id": "s6bb9ee50ab",
+  "first_seen": "2026-10-29T23:16:28Z",
+  "last_seen": "2026-11-02T15:25:46Z",
+  "event_ids": [
+   "e383546a94c",
+   "e6520e9b3f9"
+  ],
+  "title": "Nigeria: Jigawa Doctor Elected President of Nigeria's Physiotherapy Society",
+  "keywords": [
+   "Doctorate",
+   "Mahama",
+   "Physiotherapy",
+   "Society"
+  ],
+  "outlet_count": 1,
+  "summary": null
+ },
+ "sbcaf91cbb8": {
+  "id": "sbcaf91cbb8",
+  "first_seen": "2026-10-30T06:36:18Z",
+  "last_seen": "2026-11-01T21:51:36Z",
+  "event_ids": [
+   "e33161f7f56",
+   "e36603ae1ea"
+  ],
+  "title": "French presidential candidate Édouard Philippe rejects centre-right primary",
+  "keywords": [
+   "Édouard",
+   "Philippe",
+   "centre-right",
+   "embezzlement"
+  ],
+  "outlet_count": 1,
+  "summary": null
+ },
+ "s7f536692f0": {
+  "id": "s7f536692f0",
+  "first_seen": "2026-10-30T13:41:19Z",
+  "last_seen": "2026-11-02T10:25:38Z",
+  "event_ids": [
+   "e14b26ebb4a",
+   "e1c21872979",
+   "e2da7d97658"
+  ],
+  "title": "Nigerian soldiers kill top ISWAP commanders including foreign fighters",
+  "keywords": [
+   "fighters",
+   "bases",
+   "Borno",
+   "insurgents"
+  ],
+  "outlet_count": 2,
+  "summary": null
+ },
+ "sded8f49118": {
+  "id": "sded8f49118",
+  "first_seen": "2026-10-30T15:19:51Z",
+  "last_seen": "2026-11-01T23:00:00Z",
+  "event_ids": [
+   "e2ed5e900f4",
+   "e1b4cbde62f"
+  ],
+  "title": "‘Lazy’ running becomes fresh way for Tokyo runners to build community",
+  "keywords": [
+   "Anura",
+   "Dissanayake",
+   "Lazy",
+   "runners"
+  ],
+  "outlet_count": 2,
+  "summary": null
+ },
+ "se0282324f4": {
+  "id": "se0282324f4",
+  "first_seen": "2026-10-30T16:01:36Z",
+  "last_seen": "2026-11-02T11:02:01Z",
+  "event_ids": [
+   "ea80a449383",
+   "e4f8c4ca976",
+   "e6ba3d24308"
+  ],
+  "title": "Kenya: Ruto Returns to Kisii Next Week As He Courts Region That Traditionally Backed Raila",
+  "keywords": [
+   "Raila",
+   "Ruto",
+   "Ajax",
+   "Bayern"
+  ],
+  "outlet_count": 2,
+  "summary": null
+ },
+ "s2ea41add40": {
+  "id": "s2ea41add40",
+  "first_seen": "2026-10-30T20:15:13Z",
+  "last_seen": "2026-11-01T23:34:49Z",
+  "event_ids": [
+   "edfdfe00813",
+   "ef49b9012d0",
+   "ea285f06065"
+  ],
+  "title": "Don't get caught out by new Buy Now Pay Later rules",
+  "keywords": [
+   "ACA",
+   "Don't",
+   "enrollment",
+   "fashion"
+  ],
+  "outlet_count": 3,
+  "summary": null
+ },
+ "s57ba05cb2d": {
+  "id": "s57ba05cb2d",
+  "first_seen": "2026-10-30T21:25:00Z",
+  "last_seen": "2026-11-02T12:12:27Z",
+  "event_ids": [
+   "e6ab242d749",
+   "e4e4dee7f14",
+   "e7e014d1b3b",
+   "ebd998c0155"
+  ],
+  "title": "HKEX extends overnight derivatives trading as Hong Kong chases global market flow",
+  "keywords": [
+   "shorter",
+   "settlement",
+   "trading",
+   "SK"
+  ],
+  "outlet_count": 3,
+  "summary": null
+ },
+ "se82e95c23e": {
+  "id": "se82e95c23e",
+  "first_seen": "2026-10-31T05:25:54Z",
+  "last_seen": "2026-11-02T13:44:00Z",
+  "event_ids": [
+   "e57d27a8008",
+   "ee5481baa4d"
+  ],
+  "title": "Vietnam scraps child organ donors proposal after backlash",
+  "keywords": [
+   "organ",
+   "decertification",
+   "donors",
+   "near-fatal"
+  ],
+  "outlet_count": 2,
+  "summary": null
+ },
+ "sfbc5895eac": {
+  "id": "sfbc5895eac",
+  "first_seen": "2026-10-31T08:05:00Z",
+  "last_seen": "2026-11-02T09:58:36Z",
+  "event_ids": [
+   "e793fd506bf",
+   "ed464c28a2d",
+   "e61d66d3350"
+  ],
+  "title": "Halloween weekend shootings across US leave at least six dead, dozens wounded",
+  "keywords": [
+   "shootings",
+   "wounds",
+   "store",
+   "shooting"
+  ],
+  "outlet_count": 6,
+  "summary": null
+ },
+ "s8e685561dc": {
+  "id": "s8e685561dc",
+  "first_seen": "2026-10-31T09:02:09Z",
+  "last_seen": "2026-11-02T08:04:51Z",
+  "event_ids": [
+   "e1e90374a77",
+   "e9d8522650d"
+  ],
+  "title": "Usyk's path to global dominance goes through Gatton",
+  "keywords": [
+   "Gatton",
+   "Usyk",
+   "dominance",
+   "hub"
+  ],
+  "outlet_count": 2,
+  "summary": null
+ },
+ "s26ef54b1d6": {
+  "id": "s26ef54b1d6",
+  "first_seen": "2026-10-31T19:42:50Z",
+  "last_seen": "2026-11-02T04:41:56Z",
+  "event_ids": [
+   "e64b44b5006",
+   "ec392938225"
+  ],
+  "title": "Police with assault rifles begin Sydney patrols in wake of Bondi attack",
+  "keywords": [
+   "Bondi",
+   "rifles",
+   "Sydney",
+   "armed"
+  ],
+  "outlet_count": 4,
+  "summary": null
+ },
+ "s77794b9e13": {
+  "id": "s77794b9e13",
+  "first_seen": "2026-10-31T19:56:31Z",
+  "last_seen": "2026-11-02T00:36:00Z",
+  "event_ids": [
+   "ec6c3abec19",
+   "e69fe4f7f6e"
+  ],
+  "title": "As subscription numbers fall, Wowow bets on streaming venture with Docomo",
+  "keywords": [
+   "clips",
+   "creators",
+   "Docomo",
+   "Expedia"
+  ],
+  "outlet_count": 2,
+  "summary": null
+ },
+ "s5809cea3b8": {
+  "id": "s5809cea3b8",
+  "first_seen": "2026-11-01T01:34:00Z",
+  "last_seen": "2026-11-02T08:37:00Z",
+  "event_ids": [
+   "e61aa5c22aa",
+   "e12d6c19778",
+   "ec90d665b1f"
+  ],
+  "title": "GMO execs apologize for inadequate response to cyberattacks",
+  "keywords": [
+   "GMO",
+   "apologize",
+   "Kumagai",
+   "cyberattack"
+  ],
+  "outlet_count": 2,
+  "summary": null
+ },
+ "s9bad516c7a": {
+  "id": "s9bad516c7a",
+  "first_seen": "2026-11-01T02:56:55Z",
+  "last_seen": "2026-11-01T23:44:26Z",
+  "event_ids": [
+   "eda8cf50d77",
+   "eea437f9811"
+  ],
+  "title": "UAE condemns attack on Qatar’s LNG carrier in Gulf",
+  "keywords": [
+   "Qatar",
+   "condemns",
+   "Prix",
+   "Grand"
+  ],
+  "outlet_count": 1,
+  "summary": null
+ },
+ "sfa449a97ef": {
+  "id": "sfa449a97ef",
+  "first_seen": "2026-11-01T05:32:25Z",
+  "last_seen": "2026-11-02T12:15:00Z",
+  "event_ids": [
+   "ec6155120f9",
+   "ea8f2fb1445"
+  ],
+  "title": "Bulgaria’s Iotova wins presidential runoff, near-final results show",
+  "keywords": [
+   "Bulgaria",
+   "runoff",
+   "Iotova",
+   "presidential"
+  ],
+  "outlet_count": 10,
+  "summary": null
+ },
+ "sdae3717bbc": {
+  "id": "sdae3717bbc",
+  "first_seen": "2026-11-01T05:56:57Z",
+  "last_seen": "2026-11-02T10:02:39Z",
+  "event_ids": [
+   "e98955b0f2b",
+   "e55610a1a28",
+   "e8e8b5b94df"
+  ],
+  "title": "Do Animals Grieve?",
+  "keywords": [
+   "dumped",
+   "Bulacan",
+   "Grieve",
+   "Legs"
+  ],
+  "outlet_count": 2,
+  "summary": null
+ },
+ "sba1f2da8e2": {
+  "id": "sba1f2da8e2",
+  "first_seen": "2026-11-01T06:00:03Z",
+  "last_seen": "2026-11-02T04:59:33Z",
+  "event_ids": [
+   "ed28b215fc6",
+   "e5c9a036f50"
+  ],
+  "title": "Food stall pops up at Big Splash in bid to comply with lease",
+  "keywords": [
+   "bingo",
+   "comply",
+   "hall",
+   "loophole"
+  ],
+  "outlet_count": 2,
+  "summary": null
+ },
+ "s5631a81899": {
+  "id": "s5631a81899",
+  "first_seen": "2026-11-01T08:15:00Z",
+  "last_seen": "2026-11-01T22:48:58Z",
+  "event_ids": [
+   "efcf6508dbd",
+   "ee22215f12e"
+  ],
+  "title": "'Lasting legacy': Olympian remembered as inspiration after death at 34",
+  "keywords": [
+   "Lasting",
+   "Olympian",
+   "inspiration",
+   "champion"
+  ],
+  "outlet_count": 2,
+  "summary": null
+ },
+ "se30e906587": {
+  "id": "se30e906587",
+  "first_seen": "2026-11-01T09:04:00Z",
+  "last_seen": "2026-11-02T12:14:21Z",
+  "event_ids": [
+   "e748bbbecfa",
+   "e15150140d4",
+   "e8e2e97a645"
+  ],
+  "title": "Turkey moves Kurdish militant leader to new part of an island prison under peace push",
+  "keywords": [
+   "Kurdish",
+   "militant",
+   "Ocalan",
+   "part"
+  ],
+  "outlet_count": 5,
+  "summary": null
+ },
+ "sf2a577fbdc": {
+  "id": "sf2a577fbdc",
+  "first_seen": "2026-11-01T14:00:15Z",
+  "last_seen": "2026-11-01T22:43:35Z",
+  "event_ids": [
+   "e1198dbdf14",
+   "ecf05c257c3"
+  ],
+  "title": "Nationals leader Matt Canavan to run for lower house seat in possible showdown with One Nation’s James Ashby",
+  "keywords": [
+   "Canavan",
+   "Matt",
+   "showdown",
+   "Nation"
+  ],
+  "outlet_count": 2,
+  "summary": null
+ },
+ "sc43e847219": {
+  "id": "sc43e847219",
+  "first_seen": "2026-11-01T16:17:37Z",
+  "last_seen": "2026-11-02T15:47:38Z",
+  "event_ids": [
+   "ef6122758be",
+   "e742c34f4d6",
+   "ef948daaf60"
+  ],
+  "title": "Al Jazeera celebrates 30 years 'of transforming news in Middle East and beyond'",
+  "keywords": [
+   "Jazeera",
+   "transforming",
+   "Balkans",
+   "digital-first"
+  ],
+  "outlet_count": 2,
+  "summary": null
+ },
+ "s76a7ba09e4": {
+  "id": "s76a7ba09e4",
+  "first_seen": "2026-11-01T20:01:02Z",
+  "last_seen": "2026-11-01T22:06:08Z",
+  "event_ids": [
+   "e8110305c78",
+   "e54ea5ad1a3"
+  ],
+  "title": "Aboriginal-owned water testing lab shows 'science can thrive' in regions",
+  "keywords": [
+   "Aboriginal-owned",
+   "NAPLAN",
+   "pencil",
+   "regions"
+  ],
+  "outlet_count": 1,
+  "summary": null
+ },
+ "s84b601fec5": {
+  "id": "s84b601fec5",
+  "first_seen": "2026-11-02T00:30:11Z",
+  "last_seen": "2026-11-02T09:37:00Z",
+  "event_ids": [
+   "e3739068d6f",
+   "ecd6972ba90"
+  ],
+  "title": "Oji makes inroads on licorice cultivation in Japan",
+  "keywords": [
+   "inroads",
+   "licorice",
+   "OASES",
+   "Oji"
+  ],
+  "outlet_count": 2,
+  "summary": null
+ },
+ "s3948f74712": {
+  "id": "s3948f74712",
+  "first_seen": "2026-11-02T02:00:00Z",
+  "last_seen": "2026-11-02T02:00:00Z",
+  "event_ids": [
+   "eafaa1f8415",
+   "ea16206cfd9"
+  ],
+  "title": "Announcement of Capital Participation and Business Alliance with Holding Company (MI Company Inc.) of Media Business Companies Mediagene Inc. and INFOBAHN Inc.",
+  "keywords": [
+   "Inc",
+   "Announcement",
+   "INFOBAHN",
+   "Mediagene"
+  ],
+  "outlet_count": 1,
+  "summary": null
+ },
+ "s701e8980df": {
+  "id": "s701e8980df",
+  "first_seen": "2026-11-02T02:17:34Z",
+  "last_seen": "2026-11-02T06:25:45Z",
+  "event_ids": [
+   "e191ae7a2fd",
+   "e0fa76bb36b"
+  ],
+  "title": "1 Army staff sergeant dies after being found unconscious at front-line unit",
+  "keywords": [
+   "sergeant",
+   "frontline",
+   "front-line",
+   "unconscious"
+  ],
+  "outlet_count": 3,
+  "summary": null
+ },
+ "s4c2f2c9b25": {
+  "id": "s4c2f2c9b25",
+  "first_seen": "2026-11-02T02:24:41Z",
+  "last_seen": "2026-11-02T04:57:00Z",
+  "event_ids": [
+   "eb2ddfc9e4e"
+  ],
+  "title": "North Korea touts BBQ restaurant boom, but skeptics dismiss it as propaganda",
+  "keywords": [
+   "BBQ",
+   "dismiss",
+   "touts",
+   "propaganda"
+  ],
+  "outlet_count": 2,
+  "summary": null
+ },
+ "s4dc4d6d8e3": {
+  "id": "s4dc4d6d8e3",
+  "first_seen": "2026-11-02T02:28:41Z",
+  "last_seen": "2026-11-02T07:25:43Z",
+  "event_ids": [
+   "ede366a7308",
+   "eec4866f837"
+  ],
+  "title": "Pakistan assumes chairmanship of SCO Interbank Consortium for 2026-27",
+  "keywords": [
+   "consortium",
+   "chairmanship",
+   "Interbank",
+   "SCO"
+  ],
+  "outlet_count": 1,
+  "summary": null
+ },
+ "s93d4100e24": {
+  "id": "s93d4100e24",
+  "first_seen": "2026-11-02T03:58:21Z",
+  "last_seen": "2026-11-02T06:03:00Z",
+  "event_ids": [
+   "e7ad085ca60",
+   "e8bc6fdede2"
+  ],
+  "title": "Mitsui Fudosan hopes to book gains and make mark with British Library project",
+  "keywords": [
+   "bookshops",
+   "Fudosan",
+   "Mitsui",
+   "Rooney"
+  ],
+  "outlet_count": 2,
+  "summary": null
+ },
+ "s8286750c6e": {
+  "id": "s8286750c6e",
+  "first_seen": "2026-11-02T06:21:09Z",
+  "last_seen": "2026-11-02T08:49:20Z",
+  "event_ids": [
+   "ecc1ed715cd",
+   "eece2f0f9a8",
+   "e91515b9e42"
+  ],
+  "title": "Charity 'heartbroken' by theft of Christmas toys, shoes",
+  "keywords": [
+   "Christmas",
+   "charities",
+   "heartbroken",
+   "shoebox"
+  ],
+  "outlet_count": 2,
+  "summary": null
+ },
+ "se923b505c3": {
+  "id": "se923b505c3",
+  "first_seen": "2026-11-02T09:21:51Z",
+  "last_seen": "2026-11-02T11:07:41Z",
+  "event_ids": [
+   "e6833201a13"
+  ],
+  "title": "NASS Roundup: Rising school fees, insecurity, poor telecom network, other stories from House of Reps",
+  "keywords": [
+   "insecurity",
+   "NASS",
+   "Reps",
+   "poor"
+  ],
+  "outlet_count": 2,
+  "summary": null
+ },
+ "s9dd9abb5d2": {
+  "id": "s9dd9abb5d2",
+  "first_seen": "2026-11-02T10:00:00Z",
+  "last_seen": "2026-11-02T10:17:40Z",
+  "event_ids": [
+   "e4cf18331dd",
+   "edff544f73e"
+  ],
+  "title": "PZ Cussons shareholders approve N9.926bn dividend payout",
+  "keywords": [
+   "approve",
+   "Cussons",
+   "dividend",
+   "Johor-Singapore"
+  ],
+  "outlet_count": 2,
+  "summary": null
+ },
+ "s6f01b65567": {
+  "id": "s6f01b65567",
+  "first_seen": "2026-11-02T11:40:00Z",
+  "last_seen": "2026-11-02T15:59:55Z",
+  "event_ids": [
+   "ea8f279d698"
+  ],
+  "title": "US Postal Service in sprint to deliver millions of ballots by Tuesday",
+  "keywords": [
+   "sprint",
+   "postal",
+   "deliver",
+   "service"
+  ],
+  "outlet_count": 2,
+  "summary": null
+ },
+ "se6b3baf09b": {
+  "id": "se6b3baf09b",
+  "first_seen": "2026-10-28T04:23:20Z",
+  "last_seen": "2026-11-03T09:33:18Z",
+  "event_ids": [
+   "e052d492c0e",
+   "e8e52874593",
+   "eb9d7532ee4",
+   "e4f800fb7f0",
+   "eff77c68219",
+   "ec3e34cf01f"
+  ],
+  "title": "India evacuates thousands ahead of second cyclone in a week",
+  "keywords": [
+   "cyclone",
+   "glacial",
+   "flood",
+   "Bhutan"
+  ],
+  "outlet_count": 7,
+  "summary": null
+ },
+ "s2910b5bb20": {
+  "id": "s2910b5bb20",
+  "first_seen": "2026-10-28T22:27:00Z",
+  "last_seen": "2026-11-03T14:18:27Z",
+  "event_ids": [
+   "e501e5e47da",
+   "e2f52623535",
+   "e307d931323",
+   "e9acccf0bad",
+   "e7c13757f63"
+  ],
+  "title": "Pfizer hikes full-year outlook as newer products grow, taps company veteran as new CFO",
+  "keywords": [
+   "FedEx",
+   "hikes",
+   "outlook",
+   "calendar"
+  ],
+  "outlet_count": 2,
+  "summary": null
+ },
+ "s6c651855f0": {
+  "id": "s6c651855f0",
+  "first_seen": "2026-10-29T07:29:00Z",
+  "last_seen": "2026-11-03T04:19:56Z",
+  "event_ids": [
+   "ee027ea614d",
+   "e1fada7be0e",
+   "ed225a1a0bd",
+   "e98c90ffe3b",
+   "e4fe80fc014",
+   "ed111c9782f",
+   "e4257642ce2",
+   "e4eebdf9201",
+   "eb5fbb1b6d8"
+  ],
+  "title": "Beijing removes Hong Kong housing chief Winnie Ho after Tai Po fire resignation",
+  "keywords": [
+   "Tai",
+   "fire",
+   "housing",
+   "apologises"
+  ],
+  "outlet_count": 6,
+  "summary": null
+ },
+ "scd1b4322ef": {
+  "id": "scd1b4322ef",
+  "first_seen": "2026-10-29T10:34:58Z",
+  "last_seen": "2026-11-03T05:55:32Z",
+  "event_ids": [
+   "ee58e25fd2d",
+   "e6495579912",
+   "e7ebd6881b3",
+   "eaa0135fd9d",
+   "e9aef214001",
+   "e2147a0b084",
+   "e72f3403a53",
+   "ebcc4cfdfa5",
+   "e3e9139223f"
+  ],
+  "title": "Backup World Cup wheelchair travels across the world in stranger's luggage",
+  "keywords": [
+   "Cup",
+   "player",
+   "FIFA",
+   "Madagascar"
+  ],
+  "outlet_count": 3,
+  "summary": null
+ },
+ "s9ab6bd2739": {
+  "id": "s9ab6bd2739",
+  "first_seen": "2026-10-29T10:57:30Z",
+  "last_seen": "2026-11-03T15:17:59Z",
+  "event_ids": [
+   "e6f3cb8c32d",
+   "e9658f7fb3c",
+   "efb5e4780e9",
+   "e0bcc215e6b"
+  ],
+  "title": "Kenya: IG Kanja Denies Police Custody of Missing Tanzanian Activist Twaha Mwaipaya",
+  "keywords": [
+   "Circulating",
+   "Gazette",
+   "Kanja",
+   "Mobiliser'tag"
+  ],
+  "outlet_count": 1,
+  "summary": null
+ },
+ "sd4f9d67236": {
+  "id": "sd4f9d67236",
+  "first_seen": "2026-10-29T12:12:48Z",
+  "last_seen": "2026-11-03T03:00:00Z",
+  "event_ids": [
+   "ee8f1dd0314",
+   "e3eb45a3811",
+   "e2c76086f57",
+   "e9435c62b43"
+  ],
+  "title": "British adventurer Karl Bushby returns home after 28-year walk around world",
+  "keywords": [
+   "Bushby",
+   "Karl",
+   "adventurer",
+   "walk"
+  ],
+  "outlet_count": 8,
+  "summary": null
+ },
+ "s7678b9afe7": {
+  "id": "s7678b9afe7",
+  "first_seen": "2026-10-29T14:08:32Z",
+  "last_seen": "2026-11-03T15:54:39Z",
+  "event_ids": [
+   "e8ac4d5d121",
+   "ed3a63b2d2a",
+   "e39c820e58d",
+   "eb5ae8ffa09",
+   "eba85dbe470",
+   "e46a1b77a22",
+   "e0247ff54ea"
+  ],
+  "title": "Longest truce of Ukraine war, in Kherson region, set to end",
+  "keywords": [
+   "Kherson",
+   "longest",
+   "truce",
+   "brief"
+  ],
+  "outlet_count": 10,
+  "summary": null
+ },
+ "s847b7c96c2": {
+  "id": "s847b7c96c2",
+  "first_seen": "2026-10-29T17:20:57Z",
+  "last_seen": "2026-11-03T00:05:00Z",
+  "event_ids": [
+   "e9b0daec540",
+   "e9d449abbd2",
+   "efc8d07410d"
+  ],
+  "title": "Snap settles with two teens during trial testing claims social media caused depression, eating",
+  "keywords": [
+   "settles",
+   "Snap",
+   "Meta",
+   "defendant"
+  ],
+  "outlet_count": 5,
+  "summary": null
+ },
+ "s0edc89cb06": {
+  "id": "s0edc89cb06",
+  "first_seen": "2026-10-29T18:31:27Z",
+  "last_seen": "2026-11-03T02:27:51Z",
+  "event_ids": [
+   "e5f1850128a",
+   "ee9db8356aa",
+   "ef5a17ba79f",
+   "e429175b2df",
+   "e2261700168",
+   "e69fdd280f4"
+  ],
+  "title": "US urges Venezuela to follow phased plan for democratic transition",
+  "keywords": [
+   "Machado",
+   "Venezuela",
+   "Distance",
+   "floodgate"
+  ],
+  "outlet_count": 7,
+  "summary": null
+ },
+ "sf6a6c32b3a": {
+  "id": "sf6a6c32b3a",
+  "first_seen": "2026-10-29T23:00:00Z",
+  "last_seen": "2026-11-03T10:35:52Z",
+  "event_ids": [
+   "e2905bee7f7",
+   "e4002625f75"
+  ],
+  "title": "Arnold Schwarzenegger’s charity night raises record $9.75 million for US students",
+  "keywords": [
+   "Arnold",
+   "carry",
+   "Schwarzenegger",
+   "theatre"
+  ],
+  "outlet_count": 2,
+  "summary": null
+ },
+ "s139d9591a2": {
+  "id": "s139d9591a2",
+  "first_seen": "2026-10-30T05:05:52Z",
+  "last_seen": "2026-11-03T05:04:20Z",
+  "event_ids": [
+   "e87c2067005",
+   "ea5b84830a9",
+   "ea1b84ab43b",
+   "e1e973691a0"
+  ],
+  "title": "Votes counted, results out for Tasmania's 29 local councils",
+  "keywords": [
+   "Hobart",
+   "mayor-elect",
+   "Tasmania",
+   "all-male"
+  ],
+  "outlet_count": 1,
+  "summary": null
+ },
+ "s55ac1592b8": {
+  "id": "s55ac1592b8",
+  "first_seen": "2026-10-30T06:32:25Z",
+  "last_seen": "2026-11-03T00:15:20Z",
+  "event_ids": [
+   "e2eb7b241bf",
+   "ef059ee8d8d",
+   "ebd3cc2221f"
+  ],
+  "title": "Adelaide Crows star fined $2,400 and convicted for hitting pedestrian",
+  "keywords": [
+   "Adelaide",
+   "pedestrian",
+   "Crows",
+   "hitting"
+  ],
+  "outlet_count": 1,
+  "summary": null
+ },
+ "sffedd9cd23": {
+  "id": "sffedd9cd23",
+  "first_seen": "2026-10-30T07:53:38Z",
+  "last_seen": "2026-11-02T19:49:11Z",
+  "event_ids": [
+   "e1e3cf77b7c",
+   "ea0c8562d5a",
+   "e63df6ed978"
+  ],
+  "title": "Jailed couple sentenced to fresh 10 years’ imprisonment for property fraud",
+  "keywords": [
+   "sentenced",
+   "Chelogoi",
+   "imprisonment",
+   "Nairobi"
+  ],
+  "outlet_count": 3,
+  "summary": null
+ },
+ "s4c08d35242": {
+  "id": "s4c08d35242",
+  "first_seen": "2026-10-30T07:54:09Z",
+  "last_seen": "2026-11-03T08:02:09Z",
+  "event_ids": [
+   "e1c366b04b4",
+   "eccd00f3570",
+   "ef66ec063c1",
+   "ec5018fb98e"
+  ],
+  "title": "Millions see Rahul Gandhi as India’s next PM, but has anyone asked him?",
+  "keywords": [
+   "Rahul",
+   "Gandhi",
+   "attracts",
+   "Canada-India"
+  ],
+  "outlet_count": 4,
+  "summary": null
+ },
+ "s187bd0ec34": {
+  "id": "s187bd0ec34",
+  "first_seen": "2026-10-30T09:03:23Z",
+  "last_seen": "2026-11-03T04:04:00Z",
+  "event_ids": [
+   "e031938a957",
+   "e62fa84156f",
+   "eb5ec80d114",
+   "ee8af684972",
+   "e22333b7e7e",
+   "e5f67f492f7"
+  ],
+  "title": "Sea drone makers compete in Taiwan for soaring investment",
+  "keywords": [
+   "landing",
+   "drone",
+   "competitiveness",
+   "cope"
+  ],
+  "outlet_count": 4,
+  "summary": null
+ },
+ "s5c218be865": {
+  "id": "s5c218be865",
+  "first_seen": "2026-10-30T09:07:53Z",
+  "last_seen": "2026-11-03T03:45:00Z",
+  "event_ids": [
+   "ef47dfc9c5b",
+   "e35807b47e7",
+   "e7aa7b2c722"
+  ],
+  "title": "Scoot extends cancellations of Jeddah flights to end February",
+  "keywords": [
+   "flights",
+   "canceled",
+   "Feb",
+   "Jeddah"
+  ],
+  "outlet_count": 2,
+  "summary": null
+ },
+ "sc07a7850d4": {
+  "id": "sc07a7850d4",
+  "first_seen": "2026-10-30T09:34:41Z",
+  "last_seen": "2026-11-03T02:25:35Z",
+  "event_ids": [
+   "e2a7de50ce9",
+   "ea83d9f57fb",
+   "ed816d2f8f2",
+   "ea5de67274a",
+   "e498dbfeb25"
+  ],
+  "title": "Judge Clears Capitol Event: US court backs Satanic Temple’s free speech claim; Iowa plans appeal",
+  "keywords": [
+   "argument",
+   "Capitol",
+   "FOIA",
+   "request"
+  ],
+  "outlet_count": 4,
+  "summary": null
+ },
+ "s4ca87a1cfb": {
+  "id": "s4ca87a1cfb",
+  "first_seen": "2026-10-30T13:49:27Z",
+  "last_seen": "2026-11-02T19:20:00Z",
+  "event_ids": [
+   "e4c841762e3",
+   "e0a931aa247",
+   "e8eaf866a79"
+  ],
+  "title": "Farm Becomes Wildlife Retreat: Olivia Newton-John reshaped Dalwood estate; sale tied to cancer work",
+  "keywords": [
+   "Sandringham",
+   "estate",
+   "Dalwood",
+   "declining"
+  ],
+  "outlet_count": 1,
+  "summary": null
+ },
+ "sfe01c1674a": {
+  "id": "sfe01c1674a",
+  "first_seen": "2026-10-30T17:38:19Z",
+  "last_seen": "2026-11-03T03:31:00Z",
+  "event_ids": [
+   "e7228cff614",
+   "edad8657343"
+  ],
+  "title": "Fuji Media and SBI to form joint venture",
+  "keywords": [
+   "archiving",
+   "fuels",
+   "Fuji",
+   "Fujifilm"
+  ],
+  "outlet_count": 2,
+  "summary": null
+ },
+ "s8ca713bf52": {
+  "id": "s8ca713bf52",
+  "first_seen": "2026-10-30T17:38:54Z",
+  "last_seen": "2026-11-03T15:30:07Z",
+  "event_ids": [
+   "ec2c471dbaf",
+   "e09250ecfe3",
+   "e8380c67a96"
+  ],
+  "title": "Argentina’s US IPO revival stalls as market rout chills debuts",
+  "keywords": [
+   "OPay",
+   "IPO",
+   "chills",
+   "NYSE"
+  ],
+  "outlet_count": 2,
+  "summary": null
+ },
+ "sf2b616612f": {
+  "id": "sf2b616612f",
+  "first_seen": "2026-10-30T18:00:24Z",
+  "last_seen": "2026-11-02T16:57:23Z",
+  "event_ids": [
+   "e34d60649e6",
+   "e35286007c5"
+  ],
+  "title": "UK: Labour to stop cooperating with Greens in 11 councils over 'Zionism is racism' vote",
+  "keywords": [
+   "cooperating",
+   "Greens",
+   "Powerlist",
+   "Zionism"
+  ],
+  "outlet_count": 2,
+  "summary": null
+ },
+ "s1351f73533": {
+  "id": "s1351f73533",
+  "first_seen": "2026-10-30T18:21:29Z",
+  "last_seen": "2026-11-03T13:22:31Z",
+  "event_ids": [
+   "ea82b881fd4",
+   "e91bcbba150",
+   "e0808773b64",
+   "eb6d013665c",
+   "e065774186d",
+   "e1c6cfe5fc8"
+  ],
+  "title": "Russia trying to foment 'instability' in Poland, PM Tusk says",
+  "keywords": [
+   "Tusk",
+   "Poland",
+   "takeover",
+   "Polish"
+  ],
+  "outlet_count": 8,
+  "summary": null
+ },
+ "s0ca04343b0": {
+  "id": "s0ca04343b0",
+  "first_seen": "2026-10-30T18:27:13Z",
+  "last_seen": "2026-11-02T17:39:30Z",
+  "event_ids": [
+   "efcacae6216",
+   "ebea4393b4d",
+   "e92b194b326"
+  ],
+  "title": "ICE officer surrenders after grand jury indicts him for running over immigrant with vehicle in Texas",
+  "keywords": [
+   "indicts",
+   "ICE",
+   "jury",
+   "agent"
+  ],
+  "outlet_count": 4,
+  "summary": null
+ },
+ "s8513f69ec4": {
+  "id": "s8513f69ec4",
+  "first_seen": "2026-10-31T01:14:15Z",
+  "last_seen": "2026-11-03T15:00:11Z",
+  "event_ids": [
+   "e5282580594",
+   "e4b6cbf19d8"
+  ],
+  "title": "Home textile exporters to get subsidy to participate in Germany fair in 2027",
+  "keywords": [
+   "exemption",
+   "cotton",
+   "Textile",
+   "subsidy"
+  ],
+  "outlet_count": 1,
+  "summary": null
+ },
+ "sd4d48c95c2": {
+  "id": "sd4d48c95c2",
+  "first_seen": "2026-10-31T03:45:25Z",
+  "last_seen": "2026-11-02T18:00:49Z",
+  "event_ids": [
+   "ef8211c10eb",
+   "e89622e7a54"
+  ],
+  "title": "MAIDEN TITLE: ‘We did it’ — Italy’s Kimi Antonelli makes history as youngest F1 champion",
+  "keywords": [
+   "Kimi",
+   "Antonelli",
+   "Verstappen",
+   "youngest"
+  ],
+  "outlet_count": 4,
+  "summary": null
+ },
+ "sfabc5c767e": {
+  "id": "sfabc5c767e",
+  "first_seen": "2026-10-31T10:02:17Z",
+  "last_seen": "2026-11-03T00:29:00Z",
+  "event_ids": [
+   "e0c27a5cf75",
+   "efab5894bf7"
+  ],
+  "title": "Apple unsure when more foldable iPhones will be available after selling out",
+  "keywords": [
+   "iPhones",
+   "Alibaba",
+   "available",
+   "unsure"
+  ],
+  "outlet_count": 2,
+  "summary": null
+ },
+ "sd54150b765": {
+  "id": "sd54150b765",
+  "first_seen": "2026-10-31T13:30:43Z",
+  "last_seen": "2026-11-03T13:02:22Z",
+  "event_ids": [
+   "e57fccfdce4",
+   "e08c01cc57b",
+   "e75ef9e6e42"
+  ],
+  "title": "UK spy agency MI5 will not face contempt case for misleading evidence, court rules",
+  "keywords": [
+   "airbase",
+   "contempt",
+   "formally",
+   "mega-zoo"
+  ],
+  "outlet_count": 2,
+  "summary": null
+ },
+ "s7f6942a33d": {
+  "id": "s7f6942a33d",
+  "first_seen": "2026-10-31T17:36:35Z",
+  "last_seen": "2026-11-03T10:43:41Z",
+  "event_ids": [
+   "e66973ac9a7",
+   "e59de9e8a07",
+   "ea228bc6987"
+  ],
+  "title": "Asian Cup football tournament postponed due to attacks on Saudi Arabia",
+  "keywords": [
+   "postponed",
+   "Jordan",
+   "Asian",
+   "armed"
+  ],
+  "outlet_count": 5,
+  "summary": null
+ },
+ "s584d523912": {
+  "id": "s584d523912",
+  "first_seen": "2026-10-31T19:11:31Z",
+  "last_seen": "2026-11-03T10:03:31Z",
+  "event_ids": [
+   "ef9fff0b4d7",
+   "e0310a33716"
+  ],
+  "title": "Celebrating Day of the Dead, High in Mexico’s Mountains",
+  "keywords": [
+   "Mexico",
+   "celebrations",
+   "Mountains",
+   "annual"
+  ],
+  "outlet_count": 2,
+  "summary": null
+ },
+ "s5f1060a785": {
+  "id": "s5f1060a785",
+  "first_seen": "2026-10-31T20:25:37Z",
+  "last_seen": "2026-11-03T00:19:34Z",
+  "event_ids": [
+   "ed9f159d271",
+   "e531fe8cf90",
+   "e34a171f95d"
+  ],
+  "title": "Opals veteran opens door to Australian return after WNBA retirement",
+  "keywords": [
+   "beautiful",
+   "Ex-AFL",
+   "Opals",
+   "UFC"
+  ],
+  "outlet_count": 1,
+  "summary": null
+ },
+ "s480882d06d": {
+  "id": "s480882d06d",
+  "first_seen": "2026-10-31T20:30:25Z",
+  "last_seen": "2026-11-03T07:28:03Z",
+  "event_ids": [
+   "ec68970095e",
+   "eb33df94a9d"
+  ],
+  "title": "Australian fisherman, 26, wins A$1 million after catching rare red-tagged barramundi",
+  "keywords": [
+   "angler",
+   "barramundi",
+   "red-tagged",
+   "reel"
+  ],
+  "outlet_count": 2,
+  "summary": null
+ },
+ "s4523468f42": {
+  "id": "s4523468f42",
+  "first_seen": "2026-11-01T02:36:00Z",
+  "last_seen": "2026-11-03T09:01:19Z",
+  "event_ids": [
+   "eea7b524c64",
+   "e0dd09dbbcd",
+   "eac83c9bdb6",
+   "ec4c3dec799"
+  ],
+  "title": "Apple warns of ‘unprecedented’ rise in memory chip prices",
+  "keywords": [
+   "memory",
+   "Component",
+   "forecasts",
+   "Kioxia"
+  ],
+  "outlet_count": 4,
+  "summary": null
+ },
+ "s55a07169e5": {
+  "id": "s55a07169e5",
+  "first_seen": "2026-11-01T03:34:33Z",
+  "last_seen": "2026-11-02T20:32:41Z",
+  "event_ids": [
+   "ee4a7f4c64d",
+   "e68de1306d0"
+  ],
+  "title": "Water that harms the people is not a right fulfilled — it’s a threat",
+  "keywords": [
+   "accordingly",
+   "blackmail",
+   "economically",
+   "harms"
+  ],
+  "outlet_count": 2,
+  "summary": null
+ },
+ "s1b68ae05a9": {
+  "id": "s1b68ae05a9",
+  "first_seen": "2026-11-01T03:56:49Z",
+  "last_seen": "2026-11-03T17:58:24Z",
+  "event_ids": [
+   "ebd2c2291d0",
+   "e3636db6332",
+   "e7b57be9bfa",
+   "eac1c2521a7",
+   "eab946e1a77"
+  ],
+  "title": "Haley Stevens slammed over Republican endorsement, struggles to explain abrupt reversal",
+  "keywords": [
+   "Haley",
+   "Stevens",
+   "reversal",
+   "Rogers"
+  ],
+  "outlet_count": 4,
+  "summary": null
+ },
+ "s63aa46d43f": {
+  "id": "s63aa46d43f",
+  "first_seen": "2026-11-01T08:44:31Z",
+  "last_seen": "2026-11-03T06:10:07Z",
+  "event_ids": [
+   "e226ddd89e3",
+   "e6e764a2b36"
+  ],
+  "title": "Public venues offer tea and warm welcome in winter",
+  "keywords": [
+   "winter",
+   "restrictions",
+   "tea",
+   "venues"
+  ],
+  "outlet_count": 2,
+  "summary": null
+ },
+ "s595fe7aea1": {
+  "id": "s595fe7aea1",
+  "first_seen": "2026-11-01T12:39:04Z",
+  "last_seen": "2026-11-03T16:45:38Z",
+  "event_ids": [
+   "e3e1277cade",
+   "ee97c7b6934",
+   "e09879f9116",
+   "e410e5cc9d5"
+  ],
+  "title": "NMDC’s iron ore output rose 18% in Oct, sales dip amid rain impact",
+  "keywords": [
+   "Coal",
+   "activity",
+   "NMDC",
+   "ore"
+  ],
+  "outlet_count": 1,
+  "summary": null
+ },
+ "s93439f1ac1": {
+  "id": "s93439f1ac1",
+  "first_seen": "2026-11-01T14:26:43Z",
+  "last_seen": "2026-11-03T07:29:46Z",
+  "event_ids": [
+   "eaf2ae86018",
+   "e1589c7169d"
+  ],
+  "title": "Why a US-Russia showdown left Morocco celebrating",
+  "keywords": [
+   "celebrating",
+   "Morocco",
+   "resolution",
+   "showdown"
+  ],
+  "outlet_count": 2,
+  "summary": null
+ },
+ "sbe37a970b2": {
+  "id": "sbe37a970b2",
+  "first_seen": "2026-11-01T18:40:37Z",
+  "last_seen": "2026-11-02T23:59:57Z",
+  "event_ids": [
+   "ed301d23538",
+   "ecbc5d0b9ce"
+  ],
+  "title": "Robbie Williams and colourful frocks brighten Melbourne Cup under grey skies",
+  "keywords": [
+   "brighten",
+   "colourful",
+   "frocks",
+   "grey"
+  ],
+  "outlet_count": 1,
+  "summary": null
+ },
+ "sa19e92b2e9": {
+  "id": "sa19e92b2e9",
+  "first_seen": "2026-11-01T20:25:16Z",
+  "last_seen": "2026-11-03T09:23:30Z",
+  "event_ids": [
+   "e8fead1ab5c",
+   "edf977de669",
+   "ecb2ac08e52"
+  ],
+  "title": "Family seeks closure of son’s betting accounts over alleged gambling addiction",
+  "keywords": [
+   "gambling",
+   "addiction",
+   "ex-boss",
+   "shown"
+  ],
+  "outlet_count": 2,
+  "summary": null
+ },
+ "s0df0e295ec": {
+  "id": "s0df0e295ec",
+  "first_seen": "2026-11-01T20:40:20Z",
+  "last_seen": "2026-11-03T14:46:42Z",
+  "event_ids": [
+   "ec3811d31ce",
+   "ea30b1043c9"
+  ],
+  "title": "Nigeria: Kidnapped Plateau Varsity Student Regains Freedom",
+  "keywords": [
+   "Kidnapped",
+   "Maltina",
+   "N10m",
+   "Regains"
+  ],
+  "outlet_count": 2,
+  "summary": null
+ },
+ "se9394ff9e4": {
+  "id": "se9394ff9e4",
+  "first_seen": "2026-11-01T21:00:21Z",
+  "last_seen": "2026-11-03T10:36:15Z",
+  "event_ids": [
+   "e638d52fe2e",
+   "ec6db0914f5"
+  ],
+  "title": "Charlotte Miles has won the 2026 ABC Young Performers Awards",
+  "keywords": [
+   "all-female",
+   "Charlotte",
+   "Musician",
+   "Performers"
+  ],
+  "outlet_count": 2,
+  "summary": null
+ },
+ "sdc0dfabd98": {
+  "id": "sdc0dfabd98",
+  "first_seen": "2026-11-02T01:17:38Z",
+  "last_seen": "2026-11-03T05:29:41Z",
+  "event_ids": [
+   "e1c91e88714",
+   "ebd1f07c1f8",
+   "e05b10fb070"
+  ],
+  "title": "Lee orders review for establishment of cybersecurity task force",
+  "keywords": [
+   "cybersecurity",
+   "establishment",
+   "task",
+   "conduct"
+  ],
+  "outlet_count": 1,
+  "summary": null
+ },
+ "s88d3cd09ee": {
+  "id": "s88d3cd09ee",
+  "first_seen": "2026-11-02T04:45:14Z",
+  "last_seen": "2026-11-03T14:00:08Z",
+  "event_ids": [
+   "e190f0937c2",
+   "e3624556ba7",
+   "e0047ba2cfd"
+  ],
+  "title": "Cuba flight, Taiwan trade pushback, Panama probe: 7 Latin America relations reads",
+  "keywords": [
+   "reads",
+   "CCP",
+   "Panama",
+   "returning"
+  ],
+  "outlet_count": 1,
+  "summary": null
+ },
+ "s3ffd4a6ace": {
+  "id": "s3ffd4a6ace",
+  "first_seen": "2026-11-02T05:36:54Z",
+  "last_seen": "2026-11-03T15:52:56Z",
+  "event_ids": [
+   "e56c818ba65",
+   "edee0d8eb21"
+  ],
+  "title": "Do sports stars have the right to free speech?",
+  "keywords": [
+   "inappropriate",
+   "Messages",
+   "banned",
+   "stars"
+  ],
+  "outlet_count": 2,
+  "summary": null
+ },
+ "s1809ddba97": {
+  "id": "s1809ddba97",
+  "first_seen": "2026-11-02T06:27:35Z",
+  "last_seen": "2026-11-03T08:25:00Z",
+  "event_ids": [
+   "e0017d97c96",
+   "ee82a47cba6"
+  ],
+  "title": "Meet Diana Anderson: 57-year-old woman charged after dozens of keepsakes allegedly stolen from graves of loved ones in Canada; 20 families report missing items",
+  "keywords": [
+   "Anderson",
+   "forged",
+   "keepsakes",
+   "Diana"
+  ],
+  "outlet_count": 1,
+  "summary": null
+ },
+ "scef72cbf69": {
+  "id": "scef72cbf69",
+  "first_seen": "2026-11-02T07:44:24Z",
+  "last_seen": "2026-11-03T10:53:09Z",
+  "event_ids": [
+   "e663979f6e4",
+   "e5ffa6252db"
+  ],
+  "title": "Boulders dropped off coast to disrupt deep fishing",
+  "keywords": [
+   "beneath",
+   "boulder",
+   "Boulders",
+   "crushed"
+  ],
+  "outlet_count": 2,
+  "summary": null
+ },
+ "s09c77c5e5b": {
+  "id": "s09c77c5e5b",
+  "first_seen": "2026-11-02T09:05:52Z",
+  "last_seen": "2026-11-03T04:55:19Z",
+  "event_ids": [
+   "e17cc021a27",
+   "e89e221b834"
+  ],
+  "title": "Africa: Nine Out of Ten Crimes Against Journalists Go Unpunished - Unesco Report",
+  "keywords": [
+   "Unpunished",
+   "Unesco",
+   "Ten",
+   "journalists"
+  ],
+  "outlet_count": 2,
+  "summary": null
+ },
+ "s827572a221": {
+  "id": "s827572a221",
+  "first_seen": "2026-11-02T09:11:58Z",
+  "last_seen": "2026-11-03T11:00:14Z",
+  "event_ids": [
+   "ed86547a9f7",
+   "eb296c1bc9d",
+   "e5603daa22a"
+  ],
+  "title": "Beijing offers to boost China-Pakistan corridor safety as terror threat grows",
+  "keywords": [
+   "China-Pakistan",
+   "competence",
+   "hydrogen",
+   "Beijing"
+  ],
+  "outlet_count": 1,
+  "summary": null
+ },
+ "sc7b7e7cb20": {
+  "id": "sc7b7e7cb20",
+  "first_seen": "2026-11-02T09:55:20Z",
+  "last_seen": "2026-11-03T05:51:29Z",
+  "event_ids": [
+   "e9a99bff539",
+   "e3128339f37"
+  ],
+  "title": "How a Harvard dream ended in tragedy for a Pakistani family",
+  "keywords": [
+   "quit",
+   "Harvard",
+   "moved",
+   "Pakistani"
+  ],
+  "outlet_count": 2,
+  "summary": null
+ },
+ "s85ff0a79e6": {
+  "id": "s85ff0a79e6",
+  "first_seen": "2026-11-02T10:00:15Z",
+  "last_seen": "2026-11-03T01:12:10Z",
+  "event_ids": [
+   "eb272a14ae8",
+   "ef2b39988c3"
+  ],
+  "title": "Concern over corners at redeveloped $3.2 million greyhound track",
+  "keywords": [
+   "corners",
+   "Costly",
+   "Face-Lift",
+   "greyhound"
+  ],
+  "outlet_count": 2,
+  "summary": null
+ },
+ "se44d3ba1c0": {
+  "id": "se44d3ba1c0",
+  "first_seen": "2026-11-02T10:36:29Z",
+  "last_seen": "2026-11-03T11:51:52Z",
+  "event_ids": [
+   "e79862c8235",
+   "e2bb822b9f8"
+  ],
+  "title": "IndiGo to have 14 A321 XLR planes by end of 2027: CEO Willie Walsh",
+  "keywords": [
+   "IndiGo",
+   "Walsh",
+   "Willie",
+   "XLR"
+  ],
+  "outlet_count": 1,
+  "summary": null
+ },
+ "s316751cca0": {
+  "id": "s316751cca0",
+  "first_seen": "2026-11-02T10:41:52Z",
+  "last_seen": "2026-11-03T13:43:30Z",
+  "event_ids": [
+   "e733af0e42f",
+   "e2246368354"
+  ],
+  "title": "Rwanda: Nearly 550 Households Around Volcanoes National Park to Get Business Support",
+  "keywords": [
+   "Cleaner",
+   "Volcanoes",
+   "buses",
+   "households"
+  ],
+  "outlet_count": 1,
+  "summary": null
+ },
+ "s242e400b41": {
+  "id": "s242e400b41",
+  "first_seen": "2026-11-02T10:59:40Z",
+  "last_seen": "2026-11-03T09:54:52Z",
+  "event_ids": [
+   "e6097083312",
+   "e7f7d366d8c",
+   "ec9251624e8"
+  ],
+  "title": "Kenya: Gachagua Holds Talks With Ngilu At Wamunyoro Over Possible 2027 Coalition",
+  "keywords": [
+   "Gachagua",
+   "Ngilu",
+   "Wamunyoro",
+   "Fernández"
+  ],
+  "outlet_count": 2,
+  "summary": null
+ },
+ "sca7ad5076b": {
+  "id": "sca7ad5076b",
+  "first_seen": "2026-11-02T12:14:20Z",
+  "last_seen": "2026-11-03T04:39:09Z",
+  "event_ids": [
+   "ea72541c3fa",
+   "e44029a7f87"
+  ],
+  "title": "Kim Ha-seong not tendered qualifying offer by Braves",
+  "keywords": [
+   "Braves",
+   "Ha-seong",
+   "ODM",
+   "qualifying"
+  ],
+  "outlet_count": 2,
+  "summary": null
+ },
+ "sefbd617d48": {
+  "id": "sefbd617d48",
+  "first_seen": "2026-11-02T16:33:09Z",
+  "last_seen": "2026-11-03T04:20:46Z",
+  "event_ids": [
+   "edee1393f26",
+   "ea9cf9fe897"
+  ],
+  "title": "Doctor on trial over abuse of 70 children in Germany",
+  "keywords": [
+   "torture",
+   "daughter",
+   "trial",
+   "doctor"
+  ],
+  "outlet_count": 2,
+  "summary": null
+ },
+ "s7bd81a9114": {
+  "id": "s7bd81a9114",
+  "first_seen": "2026-11-02T17:03:55Z",
+  "last_seen": "2026-11-02T20:35:43Z",
+  "event_ids": [
+   "ef5b9bac00c"
+  ],
+  "title": "Martha Stewart sorry for ‘insensitive’ homeless Halloween costume post on social media",
+  "keywords": [
+   "costume",
+   "Martha",
+   "homeless",
+   "insensitive"
+  ],
+  "outlet_count": 2,
+  "summary": null
+ },
+ "s4fcf5c9364": {
+  "id": "s4fcf5c9364",
+  "first_seen": "2026-11-02T19:03:51Z",
+  "last_seen": "2026-11-02T20:35:01Z",
+  "event_ids": [
+   "e08c1195136",
+   "e41f1ac9481",
+   "e3af04894e4"
+  ],
+  "title": "Community radio station faces closure as Sydney Water issues eviction notice",
+  "keywords": [
+   "afraid",
+   "Chloroform",
+   "radio",
+   "Sydney"
+  ],
+  "outlet_count": 1,
+  "summary": null
+ },
+ "s68cbb524aa": {
+  "id": "s68cbb524aa",
+  "first_seen": "2026-11-02T19:51:54Z",
+  "last_seen": "2026-11-03T00:05:30Z",
+  "event_ids": [
+   "efb1b109aa2",
+   "e9a5aea0221"
+  ],
+  "title": "BOOK EXCERPT: The Devil Wears Sneakers — Epstein and the network that allowed him to flourish",
+  "keywords": [
+   "Devil",
+   "flourish",
+   "Groundbreaking",
+   "Pioneered"
+  ],
+  "outlet_count": 2,
+  "summary": null
+ },
+ "sb57ac4f296": {
+  "id": "sb57ac4f296",
+  "first_seen": "2026-11-03T00:41:36Z",
+  "last_seen": "2026-11-03T06:21:32Z",
+  "event_ids": [
+   "e9edf06fa52",
+   "ea41b04292d"
+  ],
+  "title": "Meet Hazmatt: Oklahoma’s 20-foot reclining robot made from discarded dumpsters, built for just over $14,000",
+  "keywords": [
+   "discarded",
+   "dumpster",
+   "dumpsters",
+   "Hazmatt"
+  ],
+  "outlet_count": 2,
+  "summary": null
+ },
+ "s808a6138a3": {
+  "id": "s808a6138a3",
+  "first_seen": "2026-11-03T02:56:00Z",
+  "last_seen": "2026-11-03T04:34:00Z",
+  "event_ids": [
+   "e57507a25b9",
+   "e1c68875fa2",
+   "eb0a5c6ca8b"
+  ],
+  "title": "Japan recognizes 3,861 people, including 99 foreign nationals, in autumn honors",
+  "keywords": [
+   "clause",
+   "honors",
+   "recipients",
+   "constitution"
+  ],
+  "outlet_count": 1,
+  "summary": null
+ },
+ "s1ed4428826": {
+  "id": "s1ed4428826",
+  "first_seen": "2026-11-03T03:20:00Z",
+  "last_seen": "2026-11-03T17:05:29Z",
+  "event_ids": [
+   "e237803d450"
+  ],
+  "title": "Disney plans thousands of layoffs while targeting 20% cost savings",
+  "keywords": [
+   "Disney",
+   "layoffs",
+   "thousand",
+   "managers"
+  ],
+  "outlet_count": 2,
+  "summary": null
+ },
+ "sedcc4a9147": {
+  "id": "sedcc4a9147",
+  "first_seen": "2026-11-03T05:04:42Z",
+  "last_seen": "2026-11-03T05:38:44Z",
+  "event_ids": [
+   "e423aa2aafc",
+   "e0dede67454"
+  ],
+  "title": "Regulatory impact analysis to be required when abolishing regulations related to life, safety",
+  "keywords": [
+   "abolishing",
+   "INSOLVENCY",
+   "lifeline",
+   "tactic"
+  ],
+  "outlet_count": 2,
+  "summary": null
+ },
+ "sb933cf5b36": {
+  "id": "sb933cf5b36",
+  "first_seen": "2026-11-03T08:01:00Z",
+  "last_seen": "2026-11-03T10:47:30Z",
+  "event_ids": [
+   "e679cb7aeec"
+  ],
+  "title": "Police dismantle protest camp in Madrid: Authorities, activists",
+  "keywords": [
+   "Madrid",
+   "dismantle",
+   "encampment",
+   "camp"
+  ],
+  "outlet_count": 2,
+  "summary": null
+ },
+ "s34c654716d": {
+  "id": "s34c654716d",
+  "first_seen": "2026-11-03T09:11:47Z",
+  "last_seen": "2026-11-03T09:39:53Z",
+  "event_ids": [
+   "e233c4f92db",
+   "e49869e034c"
+  ],
+  "title": "UNILAG VC threatens N1bn defamation suit over report on alleged financial irregularities",
+  "keywords": [
+   "VC",
+   "UNILAG",
+   "advisory",
+   "chairs"
+  ],
+  "outlet_count": 1,
+  "summary": null
+ },
+ "s316219b360": {
+  "id": "s316219b360",
+  "first_seen": "2026-11-03T09:40:15Z",
+  "last_seen": "2026-11-03T13:05:04Z",
+  "event_ids": [
+   "e6385b75ea6",
+   "e4dfb25fa50"
+  ],
+  "title": "Thai opposition leader targeted in spyware attack: Party",
+  "keywords": [
+   "Thai",
+   "Anutin",
+   "censure",
+   "spyware"
+  ],
+  "outlet_count": 1,
+  "summary": null
+ },
+ "sde4d236869": {
+  "id": "sde4d236869",
+  "first_seen": "2026-11-03T09:44:08Z",
+  "last_seen": "2026-11-03T15:12:35Z",
+  "event_ids": [
+   "e3f21d5e570"
+  ],
+  "title": "Asda appoints former Morrisons boss as chief executive as sales struggle",
+  "keywords": [
+   "Asda",
+   "ex-Morrisons",
+   "Morrisons",
+   "boss"
+  ],
+  "outlet_count": 2,
+  "summary": null
+ },
+ "s4e99bbaff0": {
+  "id": "s4e99bbaff0",
+  "first_seen": "2026-11-03T10:03:08Z",
+  "last_seen": "2026-11-03T12:58:00Z",
+  "event_ids": [
+   "ef75acd5f23",
+   "eb0bf80693f"
+  ],
+  "title": "Talking braille blocks allow people with visual impairments to walk around freely",
+  "keywords": [
+   "Braille",
+   "Bristol",
+   "brothers",
+   "impairments"
+  ],
+  "outlet_count": 2,
+  "summary": null
+ },
+ "s6a782b3dc1": {
+  "id": "s6a782b3dc1",
+  "first_seen": "2026-10-28T14:30:00Z",
+  "last_seen": "2026-11-04T09:50:16Z",
+  "event_ids": [
+   "ed732f338a2",
+   "e766a05c969",
+   "ed1c5f82bf1",
+   "eada41b0c34"
+  ],
+  "title": "India-Bangladesh Joint River Commission | Explained",
+  "keywords": [
+   "Ganges",
+   "expires",
+   "India-Bangladesh",
+   "preferential"
+  ],
+  "outlet_count": 2,
+  "summary": null
+ },
+ "s2e69e63cca": {
+  "id": "s2e69e63cca",
+  "first_seen": "2026-10-28T22:00:00Z",
+  "last_seen": "2026-11-03T22:13:09Z",
+  "event_ids": [
+   "e3b7406c144",
+   "e802844f75b",
+   "e158e7052d3",
+   "ece643c18de",
+   "e80f71663e4",
+   "e8954af91e6",
+   "ef3ef113b22"
+  ],
+  "title": "LOCAL ELECTIONS 2026: Joburg accused of using workers as ‘political pawns’ in last-minute wage deal",
+  "keywords": [
+   "Joburg",
+   "Paycheck",
+   "bore",
+   "Bosa"
+  ],
+  "outlet_count": 2,
+  "summary": null
+ },
+ "s7ef6da8d3c": {
+  "id": "s7ef6da8d3c",
+  "first_seen": "2026-10-29T02:02:28Z",
+  "last_seen": "2026-11-03T23:19:17Z",
+  "event_ids": [
+   "ea1a0271df6",
+   "e2bf994176f",
+   "e0d7df5b269",
+   "e13b9c6016e"
+  ],
+  "title": "Indian national killed after two helicopters collide in Nepal's Mount Everest region",
+  "keywords": [
+   "Everest",
+   "helicopters",
+   "collide",
+   "helicopter"
+  ],
+  "outlet_count": 10,
+  "summary": null
+ },
+ "s9b5348314b": {
+  "id": "s9b5348314b",
+  "first_seen": "2026-10-29T04:55:17Z",
+  "last_seen": "2026-11-04T09:49:05Z",
+  "event_ids": [
+   "eb6afb0d1f6",
+   "e86b645a0fe",
+   "e64177a9803",
+   "ea604dd25ca",
+   "e473a7b1227"
+  ],
+  "title": "(LEAD) Hoban Construction emerges as Hanjin KAL's largest shareholder",
+  "keywords": [
+   "Jio",
+   "Ambani",
+   "Hanjin",
+   "Hoban"
+  ],
+  "outlet_count": 4,
+  "summary": null
+ },
+ "s293e57e6f8": {
+  "id": "s293e57e6f8",
+  "first_seen": "2026-10-29T17:08:46Z",
+  "last_seen": "2026-11-03T23:23:00Z",
+  "event_ids": [
+   "ed49a152745",
+   "ea959ffb609",
+   "e6d48a8b7b9",
+   "e99a600daa0",
+   "e7d9d485087",
+   "e856a23e685",
+   "ee749554d01",
+   "e301b0239e9",
+   "e63057f4344",
+   "e401551ec4f",
+   "e207a48bdad"
+  ],
+  "title": "Trump’s DOJ sends election monitors overwhelmingly to Democratic areas",
+  "keywords": [
+   "monitors",
+   "overwhelmingly",
+   "areas",
+   "DOJ"
+  ],
+  "outlet_count": 7,
+  "summary": null
+ },
+ "s8a647bae53": {
+  "id": "s8a647bae53",
+  "first_seen": "2026-10-29T20:17:56Z",
+  "last_seen": "2026-11-04T04:08:00Z",
+  "event_ids": [
+   "ee39dc05227",
+   "ecefef42b78",
+   "e1fd1262310"
+  ],
+  "title": "Patrick Stewart embodied the value of aging actors",
+  "keywords": [
+   "Patrick",
+   "Stewart",
+   "X-Men",
+   "Trek"
+  ],
+  "outlet_count": 8,
+  "summary": null
+ },
+ "sdae63f7f0d": {
+  "id": "sdae63f7f0d",
+  "first_seen": "2026-10-30T04:47:45Z",
+  "last_seen": "2026-11-03T21:30:27Z",
+  "event_ids": [
+   "e46c3f9c77c",
+   "eb869e8b7d8",
+   "e625bfc47e9"
+  ],
+  "title": "Aboriginal affairs minister denies responsibility for WA child protection crisis",
+  "keywords": [
+   "advocate",
+   "Brumby",
+   "culling",
+   "world-renowned"
+  ],
+  "outlet_count": 2,
+  "summary": null
+ },
+ "s29e01a9bd3": {
+  "id": "s29e01a9bd3",
+  "first_seen": "2026-10-30T05:15:32Z",
+  "last_seen": "2026-11-04T04:53:52Z",
+  "event_ids": [
+   "e7dcf30a0c6",
+   "e056190fe59",
+   "ed7d2225c30"
+  ],
+  "title": "Rwanda: Why Many GBV Survivors Suffer in Silence Rather Than Seek Justice",
+  "keywords": [
+   "GBV",
+   "Nduhungirehe",
+   "Rather",
+   "Reparatory"
+  ],
+  "outlet_count": 1,
+  "summary": null
+ },
+ "secf6dd4066": {
+  "id": "secf6dd4066",
+  "first_seen": "2026-10-30T05:56:42Z",
+  "last_seen": "2026-11-03T23:41:26Z",
+  "event_ids": [
+   "e813e1c3727",
+   "e8cca84cd14",
+   "e865186cf16",
+   "eb1855391b3"
+  ],
+  "title": "Iran opens military training centre in Tehran, plans to train one million volunteers",
+  "keywords": [
+   "training",
+   "Chad",
+   "rebuild",
+   "cadets"
+  ],
+  "outlet_count": 5,
+  "summary": null
+ },
+ "s2db5fa8baa": {
+  "id": "s2db5fa8baa",
+  "first_seen": "2026-10-30T07:54:08Z",
+  "last_seen": "2026-11-03T21:36:53Z",
+  "event_ids": [
+   "e93193ed542",
+   "e449e2a4746"
+  ],
+  "title": "Chief medical officer resigns from embattled health service after three months",
+  "keywords": [
+   "downgraded",
+   "Yorkshire",
+   "Embattled",
+   "resigns"
+  ],
+  "outlet_count": 2,
+  "summary": null
+ },
+ "se2f8b9889b": {
+  "id": "se2f8b9889b",
+  "first_seen": "2026-10-30T16:44:16Z",
+  "last_seen": "2026-11-03T22:00:00Z",
+  "event_ids": [
+   "e929050725f",
+   "ee377701b8b",
+   "ef57cd25838",
+   "e0bb47d9503",
+   "e4f16d620d9",
+   "efad1d73b27"
+  ],
+  "title": "From satellites to spaceports, Thailand seeks a bigger role in Asia's space race",
+  "keywords": [
+   "moon",
+   "Accords",
+   "alignment",
+   "Asia-Europe"
+  ],
+  "outlet_count": 5,
+  "summary": null
+ },
+ "s19bd681c3c": {
+  "id": "s19bd681c3c",
+  "first_seen": "2026-10-30T18:36:01Z",
+  "last_seen": "2026-11-03T23:56:13Z",
+  "event_ids": [
+   "e279b5cb6d2",
+   "ef7f343913e",
+   "e8334b21341",
+   "ee3579180b2"
+  ],
+  "title": "Kakao Bank logs record earnings on rise in interest, non-interest income",
+  "keywords": [
+   "Akwa",
+   "Eno",
+   "Foods",
+   "Kakao"
+  ],
+  "outlet_count": 2,
+  "summary": null
+ },
+ "sf77b30cb78": {
+  "id": "sf77b30cb78",
+  "first_seen": "2026-10-31T15:36:51Z",
+  "last_seen": "2026-11-04T05:53:20Z",
+  "event_ids": [
+   "e8df1140662",
+   "e2cae680c76",
+   "ef7b4b329fa",
+   "e0f8f52ee67",
+   "e908e8394c5"
+  ],
+  "title": "Tens of thousands build 108 Buddhist stupas for Bhutan ‘mindfulness’ city",
+  "keywords": [
+   "stupas",
+   "Bhutan",
+   "mindfulness",
+   "Buddhist"
+  ],
+  "outlet_count": 6,
+  "summary": null
+ },
+ "sb0e7038150": {
+  "id": "sb0e7038150",
+  "first_seen": "2026-10-31T18:00:00Z",
+  "last_seen": "2026-11-03T23:15:00Z",
+  "event_ids": [
+   "ec9c8cd6227",
+   "e1cf89bd1d8",
+   "e9b1d32b906",
+   "e7fcd277850",
+   "e4ffbe8e082"
+  ],
+  "title": "House adds P5B to its own budget. What got bigger?",
+  "keywords": [
+   "P100M",
+   "P1B",
+   "P5B",
+   "savers"
+  ],
+  "outlet_count": 3,
+  "summary": null
+ },
+ "sa4be3e00dc": {
+  "id": "sa4be3e00dc",
+  "first_seen": "2026-11-01T07:00:20Z",
+  "last_seen": "2026-11-04T06:25:17Z",
+  "event_ids": [
+   "e9539b90279",
+   "ebefc62df3f",
+   "e1852d5b37b"
+  ],
+  "title": "Malaysia’s debut Hyrox event in jeopardy over beer sponsorship",
+  "keywords": [
+   "alcohol",
+   "beer",
+   "chicken",
+   "filthy"
+  ],
+  "outlet_count": 1,
+  "summary": null
+ },
+ "sd3b91a0d64": {
+  "id": "sd3b91a0d64",
+  "first_seen": "2026-11-01T08:00:00Z",
+  "last_seen": "2026-11-04T05:30:00Z",
+  "event_ids": [
+   "e15e4afde92",
+   "e70274f5ab9",
+   "e9c7a884ee2"
+  ],
+  "title": "BOOK EXCERPT: Scorpio Rising — The latest thriller from SA’s master of crime fiction",
+  "keywords": [
+   "popular-science",
+   "science-fiction",
+   "Scorpio",
+   "master"
+  ],
+  "outlet_count": 2,
+  "summary": null
+ },
+ "s1b9a146941": {
+  "id": "s1b9a146941",
+  "first_seen": "2026-11-01T09:55:20Z",
+  "last_seen": "2026-11-03T20:00:13Z",
+  "event_ids": [
+   "e3022b918b6",
+   "e9da0344ccf",
+   "ef4112a2712"
+  ],
+  "title": "Andy Burnham to unveil EU trade deals worth billions of pounds",
+  "keywords": [
+   "Reeves",
+   "Andy",
+   "Rachel",
+   "pounds"
+  ],
+  "outlet_count": 1,
+  "summary": null
+ },
+ "sd2efebd190": {
+  "id": "sd2efebd190",
+  "first_seen": "2026-11-01T17:23:33Z",
+  "last_seen": "2026-11-03T21:05:57Z",
+  "event_ids": [
+   "eb76854d2fb",
+   "e0dfc1b49e4",
+   "e97135df62d"
+  ],
+  "title": "OgunLNG, Deep Sea Port triggering fresh investor rush, says Abiodun",
+  "keywords": [
+   "Ogun",
+   "Chinese-operated",
+   "OgunLNG",
+   "Abiodun"
+  ],
+  "outlet_count": 1,
+  "summary": null
+ },
+ "sf4bbcdd42b": {
+  "id": "sf4bbcdd42b",
+  "first_seen": "2026-11-01T19:27:44Z",
+  "last_seen": "2026-11-03T19:36:16Z",
+  "event_ids": [
+   "ec08d7b9717",
+   "e468e2f1482"
+  ],
+  "title": "High-ranking US Democratic senator suffers stroke",
+  "keywords": [
+   "stroke",
+   "hospitalized",
+   "Murphy",
+   "Chris"
+  ],
+  "outlet_count": 3,
+  "summary": null
+ },
+ "s7bb6afff27": {
+  "id": "s7bb6afff27",
+  "first_seen": "2026-11-01T19:47:35Z",
+  "last_seen": "2026-11-03T19:26:37Z",
+  "event_ids": [
+   "e5e9d308d6a",
+   "e4d8b4d365d",
+   "ed6a84070e3",
+   "ec64166aa68",
+   "eeff538173b",
+   "e3e35d39d60",
+   "e5327019c5e",
+   "eb2fb4084fb",
+   "eafc76b6e83"
+  ],
+  "title": "Britain says many migrants will have to wait longer to win the right to stay",
+  "keywords": [
+   "wait",
+   "migrants",
+   "settle",
+   "migrant"
+  ],
+  "outlet_count": 8,
+  "summary": null
+ },
+ "sea3155f49a": {
+  "id": "sea3155f49a",
+  "first_seen": "2026-11-02T02:32:09Z",
+  "last_seen": "2026-11-04T05:38:17Z",
+  "event_ids": [
+   "e326fecff4c",
+   "ebb025a49c9",
+   "edd9095d607",
+   "e9967ea5ef1"
+  ],
+  "title": "BTS album 'Arirang' certified 'platinum' in Italy",
+  "keywords": [
+   "BTS",
+   "Hybe",
+   "lifts",
+   "tour"
+  ],
+  "outlet_count": 1,
+  "summary": null
+ },
+ "sd367723360": {
+  "id": "sd367723360",
+  "first_seen": "2026-11-02T04:32:58Z",
+  "last_seen": "2026-11-04T02:52:28Z",
+  "event_ids": [
+   "e3f736cd910",
+   "e47f2263ff2"
+  ],
+  "title": "Malaysian police arrest woman over viral shopping mall brawl",
+  "keywords": [
+   "Malaysian",
+   "slapping",
+   "viral",
+   "shopping"
+  ],
+  "outlet_count": 1,
+  "summary": null
+ },
+ "s4193b40d91": {
+  "id": "s4193b40d91",
+  "first_seen": "2026-11-02T06:22:00Z",
+  "last_seen": "2026-11-04T07:17:25Z",
+  "event_ids": [
+   "ec32e74c300",
+   "e4785d35157"
+  ],
+  "title": "Swans star returns positive drug test during roadside stop",
+  "keywords": [
+   "swans",
+   "flew",
+   "roadside",
+   "danger"
+  ],
+  "outlet_count": 2,
+  "summary": null
+ },
+ "sf8193bf96d": {
+  "id": "sf8193bf96d",
+  "first_seen": "2026-11-02T06:43:46Z",
+  "last_seen": "2026-11-04T04:10:03Z",
+  "event_ids": [
+   "e88803621d1",
+   "ed202a12c1f",
+   "e44d9aec742"
+  ],
+  "title": "Man and boy arrested after One Nation volunteer allegedly attacked with baseball bat in Victoria",
+  "keywords": [
+   "volunteer",
+   "baseball",
+   "bat",
+   "Nation"
+  ],
+  "outlet_count": 3,
+  "summary": null
+ },
+ "se8c43dfdc7": {
+  "id": "se8c43dfdc7",
+  "first_seen": "2026-11-02T07:21:08Z",
+  "last_seen": "2026-11-04T00:15:00Z",
+  "event_ids": [
+   "ef4b2adb147",
+   "e7841ddbac5"
+  ],
+  "title": "US man charged with mailing hundreds of letters containing powder to officials before midterms",
+  "keywords": [
+   "letters",
+   "bricks",
+   "businessman",
+   "containing"
+  ],
+  "outlet_count": 3,
+  "summary": null
+ },
+ "s1dff5f43dc": {
+  "id": "s1dff5f43dc",
+  "first_seen": "2026-11-02T13:30:12Z",
+  "last_seen": "2026-11-03T20:16:00Z",
+  "event_ids": [
+   "e02ce531b64",
+   "ec72c2ab276",
+   "ed87407bb55"
+  ],
+  "title": "Cristina Kirchner meets Lula’s digital strategist in a bid to replicate his comeback in Argentina",
+  "keywords": [
+   "EDA",
+   "replicate",
+   "Scaling",
+   "Tau"
+  ],
+  "outlet_count": 3,
+  "summary": null
+ },
+ "s9ff267b1ac": {
+  "id": "s9ff267b1ac",
+  "first_seen": "2026-11-03T02:00:17Z",
+  "last_seen": "2026-11-04T02:00:15Z",
+  "event_ids": [
+   "ee8d40f666a",
+   "e254413a50c"
+  ],
+  "title": "Chinese woman invites late ex-husband’s mother to live with her 12 years after divorce",
+  "keywords": [
+   "confession",
+   "divorces",
+   "ex-husband",
+   "married"
+  ],
+  "outlet_count": 1,
+  "summary": null
+ },
+ "s7d42faa016": {
+  "id": "s7d42faa016",
+  "first_seen": "2026-11-03T05:25:00Z",
+  "last_seen": "2026-11-04T05:30:00Z",
+  "event_ids": [
+   "eef61903869",
+   "e1fcc591332"
+  ],
+  "title": "Washington man loses father's ranch over financial abuse; court upholds $166,698 divorce judgment",
+  "keywords": [
+   "civil-theft",
+   "father-son",
+   "feud",
+   "judgment"
+  ],
+  "outlet_count": 1,
+  "summary": null
+ },
+ "sdd386a04ec": {
+  "id": "sdd386a04ec",
+  "first_seen": "2026-11-03T09:25:09Z",
+  "last_seen": "2026-11-04T02:51:33Z",
+  "event_ids": [
+   "e1c2d742246"
+  ],
+  "title": "‘Mogging’ crowned Collins English dictionary word of the year",
+  "keywords": [
+   "Mogging",
+   "Dictionary",
+   "Collins",
+   "word"
+  ],
+  "outlet_count": 4,
+  "summary": null
+ },
+ "s612f6b7dc8": {
+  "id": "s612f6b7dc8",
+  "first_seen": "2026-11-03T10:30:37Z",
+  "last_seen": "2026-11-04T07:39:26Z",
+  "event_ids": [
+   "e3afb144d0a",
+   "ed1770b9de3",
+   "ef36c3b6fe1"
+  ],
+  "title": "South Africa: Government Announces Fuel Adjustments",
+  "keywords": [
+   "Adjustments",
+   "curb",
+   "Drabs",
+   "Dribs"
+  ],
+  "outlet_count": 2,
+  "summary": null
+ },
+ "sa85d7e9cb0": {
+  "id": "sa85d7e9cb0",
+  "first_seen": "2026-11-03T12:02:38Z",
+  "last_seen": "2026-11-04T00:49:32Z",
+  "event_ids": [
+   "ea83de70163"
+  ],
+  "title": "Greenland parliament ratifies security deal reached with Trump",
+  "keywords": [
+   "Greenland",
+   "ratifies",
+   "Denmark",
+   "reached"
+  ],
+  "outlet_count": 5,
+  "summary": null
+ },
+ "s4224412cf6": {
+  "id": "s4224412cf6",
+  "first_seen": "2026-11-03T12:09:20Z",
+  "last_seen": "2026-11-03T23:03:45Z",
+  "event_ids": [
+   "e14bc8d0e1c",
+   "e1771e5c14d",
+   "e32a76804cc"
+  ],
+  "title": "U.S. Assisted Venezuela in Deadly Drone Strike, Officials Say",
+  "keywords": [
+   "Venezuela",
+   "allowing",
+   "assisted",
+   "prisoners"
+  ],
+  "outlet_count": 2,
+  "summary": null
+ },
+ "sfec7ee3ac5": {
+  "id": "sfec7ee3ac5",
+  "first_seen": "2026-11-03T17:04:55Z",
+  "last_seen": "2026-11-03T22:48:24Z",
+  "event_ids": [
+   "e470d9598c7",
+   "eb4fe6615e8"
+  ],
+  "title": "Choice Shonky awards 2026: From ticket sellers and Virgin flight credits to a 25-hour laundry cycle",
+  "keywords": [
+   "Shonky",
+   "Awards",
+   "Virgin",
+   "Choice"
+  ],
+  "outlet_count": 2,
+  "summary": null
+ },
+ "s69a4b7677d": {
+  "id": "s69a4b7677d",
+  "first_seen": "2026-11-04T00:00:19Z",
+  "last_seen": "2026-11-04T02:15:30Z",
+  "event_ids": [
+   "e070aac4d73",
+   "e8dcbf5003b"
+  ],
+  "title": "Navy stages maritime maneuver drills to hone operability",
+  "keywords": [
+   "hone",
+   "maneuver",
+   "operability",
+   "Solomon"
+  ],
+  "outlet_count": 2,
+  "summary": null
+ },
+ "s6b3a550c84": {
+  "id": "s6b3a550c84",
+  "first_seen": "2026-11-04T01:27:32Z",
+  "last_seen": "2026-11-04T06:24:31Z",
+  "event_ids": [
+   "e4e02b032cf",
+   "e65196dec7a",
+   "e16b85dabe6",
+   "e50a418a68f",
+   "ef44871adc2",
+   "ee27775c58f",
+   "e83493e2df3"
+  ],
+  "title": "Kansas elects first Democratic senator in almost a century",
+  "keywords": [
+   "Carolina",
+   "seat",
+   "flips",
+   "Democrat"
+  ],
+  "outlet_count": 6,
+  "summary": null
+ },
+ "sf0ab33c218": {
+  "id": "sf0ab33c218",
+  "first_seen": "2026-11-04T05:25:50Z",
+  "last_seen": "2026-11-04T06:22:12Z",
+  "event_ids": [
+   "ee3919d2c18",
+   "e9c4e190622"
+  ],
+  "title": "Kenya: KRA Seizes Illicit Cigarettes Worth Sh12m in Gatundu North",
+  "keywords": [
+   "Bungoma",
+   "Cigarettes",
+   "Flees",
+   "Gatundu"
+  ],
+  "outlet_count": 1,
+  "summary": null
+ },
+ "s6681090417": {
+  "id": "s6681090417",
+  "first_seen": "2026-11-04T06:51:15Z",
+  "last_seen": "2026-11-04T06:53:01Z",
+  "event_ids": [
+   "ef967a0a1b5",
+   "ed67638261d"
+  ],
+  "title": "Kotak Mahindra Bank gets CCI nod to acquire Deutsche Bank India's retail, private banking businesses",
+  "keywords": [
+   "Deutsche",
+   "CCI",
+   "Kotak",
+   "Mahindra"
+  ],
+  "outlet_count": 1,
+  "summary": null
+ },
+ "sdce26863ae": {
+  "id": "sdce26863ae",
+  "first_seen": "2026-10-29T00:33:11Z",
+  "last_seen": "2026-11-04T17:54:48Z",
+  "event_ids": [
+   "e18b7f21ef1",
+   "ebe645ddd1f",
+   "e23d5299eda",
+   "efebc25de26",
+   "ed2af754179",
+   "e70ccd5de36",
+   "e1c31064a41",
+   "ed025a171b3",
+   "e5d3d5514ad",
+   "e192ee6d931"
+  ],
+  "title": "Danish students join European wave of youth strikes over education cuts",
+  "keywords": [
+   "youth-led",
+   "sweep",
+   "Italy",
+   "weekend"
+  ],
+  "outlet_count": 13,
+  "summary": null
+ },
+ "s71fb9791e5": {
+  "id": "s71fb9791e5",
+  "first_seen": "2026-10-29T06:07:14Z",
+  "last_seen": "2026-11-04T17:52:15Z",
+  "event_ids": [
+   "e87ebe47538",
+   "ebed1f56edd",
+   "ea7e86408b4",
+   "ec55ef59501",
+   "e69d553a3f9",
+   "e26cb5bdeb8",
+   "e9a6f816caa",
+   "e96b5adc683",
+   "eb125cb82d4",
+   "e2ac2fe685e",
+   "ecf3c674714",
+   "efea55a5813"
+  ],
+  "title": "North Korea fires missiles after rejecting U.S. claims over Binance hack",
+  "keywords": [
+   "fires",
+   "toward",
+   "missiles",
+   "ballistic"
+  ],
+  "outlet_count": 10,
+  "summary": null
+ },
+ "sd0197b3b0a": {
+  "id": "sd0197b3b0a",
+  "first_seen": "2026-10-29T09:31:44Z",
+  "last_seen": "2026-11-04T14:03:57Z",
+  "event_ids": [
+   "efc6d43463d",
+   "e4957896874",
+   "ecf29942a80",
+   "e87b67202ca"
+  ],
+  "title": "Australian Court Hears Challenge to Social Media Ban",
+  "keywords": [
+   "under-16s",
+   "social",
+   "Reddit",
+   "ban"
+  ],
+  "outlet_count": 11,
+  "summary": null
+ },
+ "s8a5b8aa2b5": {
+  "id": "s8a5b8aa2b5",
+  "first_seen": "2026-10-29T16:46:07Z",
+  "last_seen": "2026-11-04T10:40:51Z",
+  "event_ids": [
+   "efb508c6692",
+   "e171c9df9de",
+   "e6df665c21d",
+   "e9cb07dd336"
+  ],
+  "title": "Novo shares jump as Wegovy pill sales impress, drugmaker hikes outlook",
+  "keywords": [
+   "Eli",
+   "Galaxy",
+   "impress",
+   "iPhone"
+  ],
+  "outlet_count": 3,
+  "summary": null
+ },
+ "sec8be368f1": {
+  "id": "sec8be368f1",
+  "first_seen": "2026-10-29T18:33:56Z",
+  "last_seen": "2026-11-04T17:49:25Z",
+  "event_ids": [
+   "ec248c072d2",
+   "efcc04157c7",
+   "e2338623cbb",
+   "e6973681a41"
+  ],
+  "title": "Fremont Hindu temple responds to reports of 25 noise complaints, reveals names of Indian couple who apparently filed objection; says 'we attempted to arrange meetings'",
+  "keywords": [
+   "temple",
+   "Hindu",
+   "filed",
+   "Fremont"
+  ],
+  "outlet_count": 2,
+  "summary": null
+ },
+ "sab459b086c": {
+  "id": "sab459b086c",
+  "first_seen": "2026-10-29T20:55:59Z",
+  "last_seen": "2026-11-04T18:00:00Z",
+  "event_ids": [
+   "eecc99e6919",
+   "e91b91ce058"
+  ],
+  "title": "The DNA is backwards on The Selfish Gene’s cover – again",
+  "keywords": [
+   "DNA",
+   "backwards",
+   "Bundy",
+   "Ted"
+  ],
+  "outlet_count": 2,
+  "summary": null
+ },
+ "sb601581ee8": {
+  "id": "sb601581ee8",
+  "first_seen": "2026-10-30T02:00:39Z",
+  "last_seen": "2026-11-04T10:29:01Z",
+  "event_ids": [
+   "e6d34dbcb8b",
+   "e9c36af1334",
+   "e456855c0ed",
+   "eef7ba6e294"
+  ],
+  "title": "A year after Tino: Cebu survivors strive to reclaim all they lost",
+  "keywords": [
+   "disabled",
+   "Hongkonger",
+   "Kindness",
+   "strive"
+  ],
+  "outlet_count": 2,
+  "summary": null
+ },
+ "s0fe27d14d4": {
+  "id": "s0fe27d14d4",
+  "first_seen": "2026-11-01T04:00:25Z",
+  "last_seen": "2026-11-04T17:01:45Z",
+  "event_ids": [
+   "e421987f61e",
+   "e4f4ed0d930",
+   "e88a0c1d9dc"
+  ],
+  "title": "Abuja Rent: Reps advance bill to protect tenants from exploitation",
+  "keywords": [
+   "Abuja",
+   "rent",
+   "regulate",
+   "eviction"
+  ],
+  "outlet_count": 2,
+  "summary": null
+ },
+ "s68dcf5f35f": {
+  "id": "s68dcf5f35f",
+  "first_seen": "2026-11-01T18:30:00Z",
+  "last_seen": "2026-11-04T18:30:00Z",
+  "event_ids": [
+   "e1ca671057f",
+   "e2fce3ad2c0"
+  ],
+  "title": "A wicker man shows up slob husbands in this touching love story",
+  "keywords": [
+   "Wicker",
+   "husbands",
+   "magic",
+   "sexy"
+  ],
+  "outlet_count": 1,
+  "summary": null
+ },
+ "s8a121e11e9": {
+  "id": "s8a121e11e9",
+  "first_seen": "2026-11-01T19:48:27Z",
+  "last_seen": "2026-11-04T11:46:09Z",
+  "event_ids": [
+   "e55c21929ca",
+   "e53a0aca781",
+   "e4835199f82",
+   "e125b03d428"
+  ],
+  "title": "US to drop South Africa, Rwanda from duty-free trade initiative",
+  "keywords": [
+   "duty-free",
+   "Rwanda",
+   "suspend",
+   "initiative"
+  ],
+  "outlet_count": 9,
+  "summary": null
+ },
+ "s6c500715d1": {
+  "id": "s6c500715d1",
+  "first_seen": "2026-11-02T17:22:10Z",
+  "last_seen": "2026-11-04T15:02:37Z",
+  "event_ids": [
+   "efe755ae492",
+   "e8b331f67b1",
+   "eac638d0277"
+  ],
+  "title": "Norway king's stepson must remain under house arrest, appeals court rules",
+  "keywords": [
+   "Norway",
+   "stepson",
+   "monarch",
+   "Osun"
+  ],
+  "outlet_count": 2,
+  "summary": null
+ },
+ "sa1c454a584": {
+  "id": "sa1c454a584",
+  "first_seen": "2026-11-02T17:32:15Z",
+  "last_seen": "2026-11-04T15:04:26Z",
+  "event_ids": [
+   "ee1be77cb5c",
+   "eac9a276fbd"
+  ],
+  "title": "Africa: ECA Supports Tunisia in Leveraging Expat Remittances for Productive Investment, Green Financing Mechanisms",
+  "keywords": [
+   "Tunisia",
+   "Amerigo",
+   "ECA",
+   "Expat"
+  ],
+  "outlet_count": 1,
+  "summary": null
+ },
+ "s44b19f1a76": {
+  "id": "s44b19f1a76",
+  "first_seen": "2026-11-02T19:39:58Z",
+  "last_seen": "2026-11-04T12:52:24Z",
+  "event_ids": [
+   "e7a50f52a07",
+   "e061c962dd0",
+   "e8594c2c2fa"
+  ],
+  "title": "Georgia thrift shop turns into a $9.5 million community initiative",
+  "keywords": [
+   "Atlanta",
+   "fundraiser",
+   "scholarship",
+   "thrift"
+  ],
+  "outlet_count": 1,
+  "summary": null
+ },
+ "sacd1a8c13e": {
+  "id": "sacd1a8c13e",
+  "first_seen": "2026-11-02T20:05:45Z",
+  "last_seen": "2026-11-04T14:04:27Z",
+  "event_ids": [
+   "e331572cb3e",
+   "e918d0f5263"
+  ],
+  "title": "Police confirm death of teenage girl pushed off two-storey building",
+  "keywords": [
+   "two-storey",
+   "teenage",
+   "girl",
+   "pushed"
+  ],
+  "outlet_count": 1,
+  "summary": null
+ },
+ "se1343c51bf": {
+  "id": "se1343c51bf",
+  "first_seen": "2026-11-02T20:48:56Z",
+  "last_seen": "2026-11-04T11:12:01Z",
+  "event_ids": [
+   "e5ff196c699",
+   "ea6c52b85d0",
+   "e1363d0297c"
+  ],
+  "title": "Reserved seats will address years of women’s marginalisation – APC chieftain",
+  "keywords": [
+   "seats",
+   "chieftain",
+   "marginalisation",
+   "progressive"
+  ],
+  "outlet_count": 2,
+  "summary": null
+ },
+ "sa542a4839f": {
+  "id": "sa542a4839f",
+  "first_seen": "2026-11-03T05:22:56Z",
+  "last_seen": "2026-11-04T18:23:57Z",
+  "event_ids": [
+   "e58734773ca",
+   "e4a94f59dba",
+   "e70c43aa757"
+  ],
+  "title": "Senji Kuroi Has Died. He Interpreted ‘the Salaried Soul.’",
+  "keywords": [
+   "BHEKISISA",
+   "Interpreted",
+   "Kuroi",
+   "matriarch"
+  ],
+  "outlet_count": 3,
+  "summary": null
+ },
+ "s97c7ac7b14": {
+  "id": "s97c7ac7b14",
+  "first_seen": "2026-11-03T05:46:00Z",
+  "last_seen": "2026-11-04T15:08:48Z",
+  "event_ids": [
+   "ec6f7ed578f",
+   "e94cb58556a"
+  ],
+  "title": "The DEA banned a drug some opioid users called a miracle",
+  "keywords": [
+   "busted",
+   "DEA",
+   "miracle",
+   "Opioid"
+  ],
+  "outlet_count": 2,
+  "summary": null
+ },
+ "s38415c2d88": {
+  "id": "s38415c2d88",
+  "first_seen": "2026-11-03T07:00:24Z",
+  "last_seen": "2026-11-04T15:56:54Z",
+  "event_ids": [
+   "e9d8dd50453",
+   "eefb8a20e00",
+   "ed1d0a1f369"
+  ],
+  "title": "Dapo Akande elected as ICJ judge, restoring British presence inside highest UN court",
+  "keywords": [
+   "Akande",
+   "Dapo",
+   "Kaura",
+   "restoring"
+  ],
+  "outlet_count": 3,
+  "summary": null
+ },
+ "sdbc7cd265c": {
+  "id": "sdbc7cd265c",
+  "first_seen": "2026-11-03T07:44:28Z",
+  "last_seen": "2026-11-04T13:30:00Z",
+  "event_ids": [
+   "e611bda4b54",
+   "e001a99ae27"
+  ],
+  "title": "Man who inherited £50m Cornwall estate after DNA test found guilty in pub fight",
+  "keywords": [
+   "Cornwall",
+   "mince",
+   "packet",
+   "pub"
+  ],
+  "outlet_count": 1,
+  "summary": null
+ },
+ "s5e56468e9a": {
+  "id": "s5e56468e9a",
+  "first_seen": "2026-11-03T15:18:58Z",
+  "last_seen": "2026-11-04T13:00:32Z",
+  "event_ids": [
+   "e0447fe006f",
+   "eb2ca50507a"
+  ],
+  "title": "Ethiopia: Ethiopian-American Pleads Guilty to Spying for Ethiopia, Faces Up to 22 Years in U.S. Prison",
+  "keywords": [
+   "Colonial-Era",
+   "Ethiopian-American",
+   "GERD",
+   "Invoke"
+  ],
+  "outlet_count": 2,
+  "summary": null
+ },
+ "sf26d3f760a": {
+  "id": "sf26d3f760a",
+  "first_seen": "2026-11-04T08:30:15Z",
+  "last_seen": "2026-11-04T11:07:22Z",
+  "event_ids": [
+   "e358518dcd9",
+   "eb910d8af31"
+  ],
+  "title": "Vonovia sharply criticizes Berlin’s possible apartment expropriation plans",
+  "keywords": [
+   "expropriation",
+   "Nexperia",
+   "restructuring",
+   "Vonovia"
+  ],
+  "outlet_count": 2,
+  "summary": null
+ },
+ "sb40ed620f0": {
+  "id": "sb40ed620f0",
+  "first_seen": "2026-11-04T11:30:26Z",
+  "last_seen": "2026-11-04T17:33:22Z",
+  "event_ids": [
+   "ed642933857",
+   "eb35c6551f4"
+  ],
+  "title": "Tinubu’s Education Reforms: FG disburses ₦372.62bn in student loans, trains 156,446 TVET beneficiaries",
+  "keywords": [
+   "disburses",
+   "Drove",
+   "TVET",
+   "beneficiaries"
+  ],
+  "outlet_count": 2,
+  "summary": null
+ },
+ "s467d94ec33": {
+  "id": "s467d94ec33",
+  "first_seen": "2026-10-28T18:00:00Z",
+  "last_seen": "2026-11-05T00:32:09Z",
+  "event_ids": [
+   "e3a7ad50232",
+   "ed12269280c",
+   "eea47e240a2"
+  ],
+  "title": "Would you take a test to see if your life will be cut short? I did - and it changed me",
+  "keywords": [
+   "Observatory",
+   "changed",
+   "eight-year-old",
+   "taught"
+  ],
+  "outlet_count": 3,
+  "summary": null
+ },
+ "s7afcd14b50": {
+  "id": "s7afcd14b50",
+  "first_seen": "2026-10-29T08:59:00Z",
+  "last_seen": "2026-11-05T00:52:41Z",
+  "event_ids": [
+   "ec0f705d541",
+   "e7340971256",
+   "e8555818b22"
+  ],
+  "title": "UK man faces charges over hidden camera in toilet on Japan-Singapore flight",
+  "keywords": [
+   "Japan-Singapore",
+   "SPF",
+   "syndicate",
+   "camera"
+  ],
+  "outlet_count": 3,
+  "summary": null
+ },
+ "seb0443da6a": {
+  "id": "seb0443da6a",
+  "first_seen": "2026-10-29T13:56:17Z",
+  "last_seen": "2026-11-04T19:42:37Z",
+  "event_ids": [
+   "eaeab21ca7a",
+   "e6329c16c65"
+  ],
+  "title": "Number plates in same family for 99 years sell for record price in ACT",
+  "keywords": [
+   "plates",
+   "introduces",
+   "Italians",
+   "Meloni"
+  ],
+  "outlet_count": 2,
+  "summary": null
+ },
+ "s334cd8d24f": {
+  "id": "s334cd8d24f",
+  "first_seen": "2026-10-29T16:24:10Z",
+  "last_seen": "2026-11-04T21:10:55Z",
+  "event_ids": [
+   "e25258c2764",
+   "eb379320b3e",
+   "e4823c7333f",
+   "e5f6e5c90be",
+   "eeab8648d77",
+   "ed9f56aaf9b",
+   "ee5a9f5dbc1",
+   "e3d8a5a5ca0",
+   "e3390b9f108",
+   "ebdf897894f",
+   "e32311b151e",
+   "ee87382aca1",
+   "e596c199866"
+  ],
+  "title": "UK’s King Charles calls slavery ‘monstrous injustice’, as PM mulls apology",
+  "keywords": [
+   "slavery",
+   "reparations",
+   "apology",
+   "formal"
+  ],
+  "outlet_count": 13,
+  "summary": null
+ },
+ "sfaf16eaeb1": {
+  "id": "sfaf16eaeb1",
+  "first_seen": "2026-10-30T01:00:00Z",
+  "last_seen": "2026-11-04T23:23:03Z",
+  "event_ids": [
+   "e31aa8b7571",
+   "ef94a8de8bb",
+   "ea493d751e4",
+   "eea7fa02ddf",
+   "e2435bb8e8d",
+   "e118b6aaea9"
+  ],
+  "title": "A 'demand decade' ahead for energy? BP, Baker Hughes CEOs weigh the investment outlook",
+  "keywords": [
+   "refining",
+   "profits",
+   "Baker",
+   "Chevron"
+  ],
+  "outlet_count": 6,
+  "summary": null
+ },
+ "scb1e2c15fb": {
+  "id": "scb1e2c15fb",
+  "first_seen": "2026-11-01T19:43:33Z",
+  "last_seen": "2026-11-04T19:29:00Z",
+  "event_ids": [
+   "edaaeae47dc",
+   "ef1c8750a0b"
+  ],
+  "title": "Indiana dentist challenges $964-a-week child support over $130,000 Cybertruck benefit",
+  "keywords": [
+   "a-week",
+   "abuser",
+   "Cybertruck",
+   "dentist"
+  ],
+  "outlet_count": 2,
+  "summary": null
+ },
+ "sa6509c74b7": {
+  "id": "sa6509c74b7",
+  "first_seen": "2026-11-01T21:24:59Z",
+  "last_seen": "2026-11-04T22:36:09Z",
+  "event_ids": [
+   "e218bafdb1f",
+   "e7fca041e9b",
+   "eacfd877bd2"
+  ],
+  "title": "Crocodile's day trip to popular resort island sparks commotion",
+  "keywords": [
+   "Crocodile",
+   "commotion",
+   "rowing",
+   "fisherman"
+  ],
+  "outlet_count": 1,
+  "summary": null
+ },
+ "sdb52d89e3f": {
+  "id": "sdb52d89e3f",
+  "first_seen": "2026-11-02T07:45:35Z",
+  "last_seen": "2026-11-04T20:04:41Z",
+  "event_ids": [
+   "ea105409a53",
+   "e3304cf3146"
+  ],
+  "title": "Wajahat Ali's racist rant against Vivek Ramaswamy, Kash Patel goes viral: 'Fair and lovely cream...Whites will never accept...'",
+  "keywords": [
+   "Ali",
+   "Kash",
+   "lovely",
+   "Patel"
+  ],
+  "outlet_count": 2,
+  "summary": null
+ },
+ "se4fa0fbf3b": {
+  "id": "se4fa0fbf3b",
+  "first_seen": "2026-11-02T13:00:34Z",
+  "last_seen": "2026-11-04T19:26:42Z",
+  "event_ids": [
+   "ee3ae848036",
+   "eca9cbbd894"
+  ],
+  "title": "The newcomer shaping up as NZ's next potential 'kingmaker'",
+  "keywords": [
+   "Connor",
+   "Grist",
+   "kingmaker",
+   "newcomer"
+  ],
+  "outlet_count": 2,
+  "summary": null
+ },
+ "sf8680ed2d2": {
+  "id": "sf8680ed2d2",
+  "first_seen": "2026-11-02T14:23:44Z",
+  "last_seen": "2026-11-04T21:25:05Z",
+  "event_ids": [
+   "e9616404f84",
+   "eeed943e859"
+  ],
+  "title": "LAW AND DISORDER: Slain Joburg attorney represented PA councillor linked to disputed gang claims",
+  "keywords": [
+   "BENT",
+   "Mobsters",
+   "PA",
+   "represented"
+  ],
+  "outlet_count": 1,
+  "summary": null
+ },
+ "se538897ef9": {
+  "id": "se538897ef9",
+  "first_seen": "2026-11-02T17:04:12Z",
+  "last_seen": "2026-11-04T21:24:08Z",
+  "event_ids": [
+   "e71862e4b74",
+   "e24158a1ff7"
+  ],
+  "title": "A Lawsuit Says the McRib Is Lacking Something You Might Expect It to Have",
+  "keywords": [
+   "JPC",
+   "IDBI",
+   "lacking",
+   "McRib"
+  ],
+  "outlet_count": 2,
+  "summary": null
+ },
+ "s54f84a5887": {
+  "id": "s54f84a5887",
+  "first_seen": "2026-11-03T06:32:59Z",
+  "last_seen": "2026-11-05T01:03:59Z",
+  "event_ids": [
+   "e28da936ba3",
+   "e45960a3c9a",
+   "e5eabfe93cc"
+  ],
+  "title": "Brazil soccer match sets world record for most red cards after mass brawl",
+  "keywords": [
+   "amount",
+   "balls",
+   "clincher",
+   "Match-used"
+  ],
+  "outlet_count": 2,
+  "summary": null
+ },
+ "s3982eef593": {
+  "id": "s3982eef593",
+  "first_seen": "2026-11-03T10:10:00Z",
+  "last_seen": "2026-11-05T00:56:00Z",
+  "event_ids": [
+   "e61c7e767c6",
+   "eb818f17848"
+  ],
+  "title": "JB developer ordered to pay US$2.58 million to condo owners, including Singaporeans, over delays",
+  "keywords": [
+   "JB",
+   "Singaporeans",
+   "revival",
+   "condo"
+  ],
+  "outlet_count": 2,
+  "summary": null
+ },
+ "sa7db197460": {
+  "id": "sa7db197460",
+  "first_seen": "2026-11-03T10:20:18Z",
+  "last_seen": "2026-11-04T20:54:10Z",
+  "event_ids": [
+   "e4d5edd3ab8",
+   "e7437b2b1b0"
+  ],
+  "title": "EFCC, Australian police sign MoU to tackle cybercrime",
+  "keywords": [
+   "Matlosana",
+   "MoU",
+   "cybercrime",
+   "Dodgy"
+  ],
+  "outlet_count": 2,
+  "summary": null
+ },
+ "s04f97b782b": {
+  "id": "s04f97b782b",
+  "first_seen": "2026-11-03T14:40:03Z",
+  "last_seen": "2026-11-05T00:14:50Z",
+  "event_ids": [
+   "e9d03fc8264",
+   "e8b8b497c49",
+   "eae28a3e117",
+   "e333f8cdedb"
+  ],
+  "title": "Starting pitchers engage in memorable duel in Korean Series",
+  "keywords": [
+   "pitchers",
+   "slugger",
+   "Allen",
+   "Crafty"
+  ],
+  "outlet_count": 1,
+  "summary": null
+ },
+ "s14e01fc4ad": {
+  "id": "s14e01fc4ad",
+  "first_seen": "2026-11-04T04:34:41Z",
+  "last_seen": "2026-11-04T21:00:02Z",
+  "event_ids": [
+   "eeef6f75d20",
+   "e03c64aaae2"
+  ],
+  "title": "'It would be a scandal': NT government accused of hiding youth prison from UN",
+  "keywords": [
+   "NT",
+   "hiding",
+   "governments",
+   "detention"
+  ],
+  "outlet_count": 1,
+  "summary": null
+ },
+ "s30faf970ac": {
+  "id": "s30faf970ac",
+  "first_seen": "2026-11-04T05:27:39Z",
+  "last_seen": "2026-11-04T20:33:10Z",
+  "event_ids": [
+   "ec4284f8e77",
+   "eb81249d4b8",
+   "edb46cc3e33"
+  ],
+  "title": "Democrat Troy Jackson ousts Republican Senator Susan Collins in Maine",
+  "keywords": [
+   "Maine",
+   "Troy",
+   "Susan",
+   "Jackson"
+  ],
+  "outlet_count": 4,
+  "summary": null
+ },
+ "sce2402fa65": {
+  "id": "sce2402fa65",
+  "first_seen": "2026-11-04T05:37:54Z",
+  "last_seen": "2026-11-04T21:16:07Z",
+  "event_ids": [
+   "e103d6d528b",
+   "e2805c10fe1"
+  ],
+  "title": "Education ministers agree to biggest school system shake-up in years",
+  "keywords": [
+   "successful",
+   "shake-up",
+   "announces",
+   "Gov't"
+  ],
+  "outlet_count": 2,
+  "summary": null
+ },
+ "se89bd0fa87": {
+  "id": "se89bd0fa87",
+  "first_seen": "2026-11-04T09:13:15Z",
+  "last_seen": "2026-11-05T00:57:31Z",
+  "event_ids": [
+   "eec81a9152b",
+   "e6a62dc3ef4"
+  ],
+  "title": "Federal Court challenge to Adelaide MotoGP circuit falls over",
+  "keywords": [
+   "circuit",
+   "junks",
+   "Romualdez",
+   "MotoGP"
+  ],
+  "outlet_count": 2,
+  "summary": null
+ },
+ "scf2a9b370b": {
+  "id": "scf2a9b370b",
+  "first_seen": "2026-11-04T19:29:42Z",
+  "last_seen": "2026-11-05T00:35:00Z",
+  "event_ids": [
+   "ef4d9e1ff0f"
+  ],
+  "title": "Citi employee killed in shooting at Florida office, suspect dead",
+  "keywords": [
+   "Citi",
+   "Citibank",
+   "shooting",
+   "complex"
+  ],
+  "outlet_count": 2,
+  "summary": null
+ },
+ "s2021f8a2c2": {
+  "id": "s2021f8a2c2",
+  "first_seen": "2026-11-04T22:55:30Z",
+  "last_seen": "2026-11-05T01:11:26Z",
+  "event_ids": [
+   "e223e61d6b8"
+  ],
+  "title": "White House panel delays hearing on Fed's Lisa Cook to Dec. 14",
+  "keywords": [
+   "delays",
+   "Lisa",
+   "hearing",
+   "Cook"
+  ],
+  "outlet_count": 2,
+  "summary": null
+ },
+ "sde43710ffe": {
+  "id": "sde43710ffe",
+  "first_seen": "2026-10-28T18:30:51Z",
+  "last_seen": "2026-11-05T10:03:28Z",
+  "event_ids": [
+   "e8cc0306ab1",
+   "e7c1a841dc7",
+   "e55b0871444",
+   "ec3cb70694c"
+  ],
+  "title": "Amazon Kindle Colorsoft Review: The Single-Task Gadget of Our Times",
+  "keywords": [
+   "MacBook",
+   "Pro",
+   "display",
+   "Colorsoft"
+  ],
+  "outlet_count": 2,
+  "summary": null
+ },
+ "s273524c410": {
+  "id": "s273524c410",
+  "first_seen": "2026-10-29T18:46:17Z",
+  "last_seen": "2026-11-05T08:21:11Z",
+  "event_ids": [
+   "ea6009e2b59",
+   "ec4a0449dbd",
+   "e5958256832",
+   "e815ba8d771"
+  ],
+  "title": "Jaishankar urges Commonwealth partners to 'de-risk and diversify'",
+  "keywords": [
+   "Antigua",
+   "Commonwealth",
+   "Jaishankar",
+   "de-risk"
+  ],
+  "outlet_count": 3,
+  "summary": null
+ },
+ "s4e189f0949": {
+  "id": "s4e189f0949",
+  "first_seen": "2026-10-30T08:20:40Z",
+  "last_seen": "2026-11-05T10:07:42Z",
+  "event_ids": [
+   "e7adb031747",
+   "efbd48c6351",
+   "ef68240147d"
+  ],
+  "title": "Sudan: Sanctions Against Commanders Implicated in Sudan Rapes 'Seek Accountability', Says UK Minister",
+  "keywords": [
+   "commanders",
+   "Implicated",
+   "surrounding",
+   "rapes"
+  ],
+  "outlet_count": 3,
+  "summary": null
+ },
+ "sc13f9a565d": {
+  "id": "sc13f9a565d",
+  "first_seen": "2026-10-30T16:43:19Z",
+  "last_seen": "2026-11-05T02:01:31Z",
+  "event_ids": [
+   "e36960801ac",
+   "e1c0fc0fde7",
+   "eef5891edd9",
+   "e317ea5b155",
+   "e14bc1c21f2",
+   "ece63179c3f",
+   "e43a4c6f74c",
+   "e05be6ce566"
+  ],
+  "title": "Taliban voices 'serious concern' over US plan to deport Afghan migrants via Pakistan",
+  "keywords": [
+   "Afghan",
+   "deportation",
+   "deport",
+   "immigrants"
+  ],
+  "outlet_count": 10,
+  "summary": null
+ },
+ "s7df826670a": {
+  "id": "s7df826670a",
+  "first_seen": "2026-10-30T22:43:48Z",
+  "last_seen": "2026-11-05T06:09:14Z",
+  "event_ids": [
+   "e93b5a2967b",
+   "eed1df139e3",
+   "e9b7bd42075",
+   "eda4ad63d28"
+  ],
+  "title": "Mother of Ghanaian boy killed in US 'wants justice' as she flies for funeral",
+  "keywords": [
+   "Bronx",
+   "Frimpong",
+   "Javits",
+   "Mamdani"
+  ],
+  "outlet_count": 6,
+  "summary": null
+ },
+ "sf9bd530e1b": {
+  "id": "sf9bd530e1b",
+  "first_seen": "2026-10-31T03:27:49Z",
+  "last_seen": "2026-11-05T09:22:02Z",
+  "event_ids": [
+   "e2bd7c325a9",
+   "eea8a38fb8e",
+   "e1ca30eead6",
+   "ee00b50f8a8"
+  ],
+  "title": "Hong Kong working carers shun family-friendly measures amid stigma fears: study",
+  "keywords": [
+   "multicultural",
+   "fairness",
+   "family-friendly",
+   "marriages"
+  ],
+  "outlet_count": 2,
+  "summary": null
+ },
+ "sde00a5cf53": {
+  "id": "sde00a5cf53",
+  "first_seen": "2026-10-31T05:37:51Z",
+  "last_seen": "2026-11-05T08:34:58Z",
+  "event_ids": [
+   "e34316c6614",
+   "e66d5ff9dee"
+  ],
+  "title": "NASA astronauts cast US election votes from the International Space Station",
+  "keywords": [
+   "astronauts",
+   "reactors",
+   "moon",
+   "racing"
+  ],
+  "outlet_count": 2,
+  "summary": null
+ },
+ "s1f95832a57": {
+  "id": "s1f95832a57",
+  "first_seen": "2026-10-31T07:01:00Z",
+  "last_seen": "2026-11-05T07:54:20Z",
+  "event_ids": [
+   "e71ada4f9fb",
+   "ed2bb0b7329",
+   "e843283fe32"
+  ],
+  "title": "Lured into an online scam network, an African man spent almost a year in Cambodia trying to go home",
+  "keywords": [
+   "relocated",
+   "operate",
+   "scam",
+   "Cambodia"
+  ],
+  "outlet_count": 4,
+  "summary": null
+ },
+ "sa22faa2a8a": {
+  "id": "sa22faa2a8a",
+  "first_seen": "2026-10-31T10:48:29Z",
+  "last_seen": "2026-11-05T06:58:21Z",
+  "event_ids": [
+   "e49e60b7e19",
+   "e2a1c354d02"
+  ],
+  "title": "Ex-Politburo member Ma Xingrui’s corruption charges extend to end of last century",
+  "keywords": [
+   "Xingrui",
+   "Chengyu",
+   "CNOOC",
+   "Ex-Politburo"
+  ],
+  "outlet_count": 2,
+  "summary": null
+ },
+ "s730539ab12": {
+  "id": "s730539ab12",
+  "first_seen": "2026-10-31T20:26:00Z",
+  "last_seen": "2026-11-05T07:25:31Z",
+  "event_ids": [
+   "ef749137257",
+   "e8223fa8095",
+   "e728e3726cf"
+  ],
+  "title": "Kanye West's 6,713-acre Wyoming ranch returns to family that owned it for generations",
+  "keywords": [
+   "beside",
+   "Kanye",
+   "lyrics",
+   "permanently"
+  ],
+  "outlet_count": 2,
+  "summary": null
+ },
+ "s07f72013dd": {
+  "id": "s07f72013dd",
+  "first_seen": "2026-10-31T22:00:00Z",
+  "last_seen": "2026-11-05T04:57:31Z",
+  "event_ids": [
+   "ea59e04d61d",
+   "ee8a0882faa",
+   "e48fe5accce",
+   "e330aca9425"
+  ],
+  "title": "Indonesia Q3 GDP growth at 5.47%, beats expectations",
+  "keywords": [
+   "per-person",
+   "GDP",
+   "surpasses",
+   "Indonesia"
+  ],
+  "outlet_count": 3,
+  "summary": null
+ },
+ "se9c8cb82d7": {
+  "id": "se9c8cb82d7",
+  "first_seen": "2026-11-01T10:04:00Z",
+  "last_seen": "2026-11-05T06:06:53Z",
+  "event_ids": [
+   "e8f0c7db1f0",
+   "ecb1f5324d2",
+   "e0b6ad657d1",
+   "eb6ce75f23e",
+   "e475087f22c",
+   "ec8a4f87cf8",
+   "eb50873a4f6"
+  ],
+  "title": "US allies see a weakened Trump but they’re wary of the backlash",
+  "keywords": [
+   "fractured",
+   "assist",
+   "sharing",
+   "isolation"
+  ],
+  "outlet_count": 8,
+  "summary": null
+ },
+ "s658ac1251b": {
+  "id": "s658ac1251b",
+  "first_seen": "2026-11-01T18:23:57Z",
+  "last_seen": "2026-11-05T04:24:21Z",
+  "event_ids": [
+   "e227e311487",
+   "e116e2db4ae",
+   "eb813b77078",
+   "e6612d27100",
+   "ef232998ebc",
+   "e8ce10d2acf"
+  ],
+  "title": "Somalia: Somalia Condemns Israel's Appointment of Ambassador to Hargeisa, Embassy Construction Move",
+  "keywords": [
+   "Somaliland",
+   "ambassador",
+   "Hargeisa",
+   "credentials"
+  ],
+  "outlet_count": 5,
+  "summary": null
+ },
+ "saac9b37bb7": {
+  "id": "saac9b37bb7",
+  "first_seen": "2026-11-01T23:00:04Z",
+  "last_seen": "2026-11-05T05:50:35Z",
+  "event_ids": [
+   "ebe9e55da35",
+   "e2d9afd097b"
+  ],
+  "title": "It was a 90s anthem that made millions from a 'stolen' sweet lullaby",
+  "keywords": [
+   "anthem",
+   "lullaby",
+   "Tws",
+   "uplifting"
+  ],
+  "outlet_count": 2,
+  "summary": null
+ },
+ "sa7e7307f00": {
+  "id": "sa7e7307f00",
+  "first_seen": "2026-11-02T03:37:40Z",
+  "last_seen": "2026-11-05T09:53:12Z",
+  "event_ids": [
+   "e1fbac32f2f",
+   "e5010eb6f3c",
+   "e43ace62086"
+  ],
+  "title": "Mainland Chinese firm, director admit fraud in HK$52.9m Hong Kong bottled water scandal",
+  "keywords": [
+   "HK",
+   "admit",
+   "bottled",
+   "confidential"
+  ],
+  "outlet_count": 1,
+  "summary": null
+ },
+ "saee1eb87a8": {
+  "id": "saee1eb87a8",
+  "first_seen": "2026-11-02T18:30:00Z",
+  "last_seen": "2026-11-05T02:22:00Z",
+  "event_ids": [
+   "e6aedd7e96f",
+   "e480057da2d"
+  ],
+  "title": "36 years later: Hungary opens Communist-era secret service files",
+  "keywords": [
+   "communist-era",
+   "Hungary",
+   "informer",
+   "files"
+  ],
+  "outlet_count": 5,
+  "summary": null
+ },
+ "s7ba464523a": {
+  "id": "s7ba464523a",
+  "first_seen": "2026-11-03T05:59:18Z",
+  "last_seen": "2026-11-05T08:41:39Z",
+  "event_ids": [
+   "e1ca68d1d94",
+   "e49436a2fd7",
+   "e85aca885f6"
+  ],
+  "title": "Woman alleged to have stalked Greens senator appears in court",
+  "keywords": [
+   "Greens",
+   "stalking",
+   "Jordon",
+   "stalked"
+  ],
+  "outlet_count": 2,
+  "summary": null
+ },
+ "sb64ca528ae": {
+  "id": "sb64ca528ae",
+  "first_seen": "2026-11-03T06:27:53Z",
+  "last_seen": "2026-11-05T10:04:51Z",
+  "event_ids": [
+   "e6aac420fe4",
+   "e95a7aa2475"
+  ],
+  "title": "Drunk and dangerous e-bike riders face on-the-spot fines under crackdown",
+  "keywords": [
+   "riders",
+   "fines",
+   "excess",
+   "LTFRB"
+  ],
+  "outlet_count": 2,
+  "summary": null
+ },
+ "s18c92e3285": {
+  "id": "s18c92e3285",
+  "first_seen": "2026-11-03T09:27:19Z",
+  "last_seen": "2026-11-05T04:24:12Z",
+  "event_ids": [
+   "ed853e39d3d",
+   "ef83986b1e3"
+  ],
+  "title": "Czech public media launch strike, accusing government of political meddling",
+  "keywords": [
+   "Vet",
+   "Czech",
+   "meddling",
+   "broadcasts"
+  ],
+  "outlet_count": 3,
+  "summary": null
+ },
+ "s956eb005dd": {
+  "id": "s956eb005dd",
+  "first_seen": "2026-11-03T11:57:44Z",
+  "last_seen": "2026-11-05T03:14:08Z",
+  "event_ids": [
+   "efa1ce60726",
+   "efe94baff41"
+  ],
+  "title": "SCIA, police to form joint team to investigate Yoon's martial law bid",
+  "keywords": [
+   "CA",
+   "Compel",
+   "natives",
+   "SCIA"
+  ],
+  "outlet_count": 2,
+  "summary": null
+ },
+ "s8d9902ea99": {
+  "id": "s8d9902ea99",
+  "first_seen": "2026-11-03T14:17:42Z",
+  "last_seen": "2026-11-05T10:44:16Z",
+  "event_ids": [
+   "e3eba827fea",
+   "ee7544ffefd",
+   "e55b1739f89"
+  ],
+  "title": "Japan's Sony reports a hefty profit on the back of its blockbuster 'Spider-Man' movie",
+  "keywords": [
+   "Sony",
+   "Spider-Man",
+   "Versant",
+   "Hefty"
+  ],
+  "outlet_count": 3,
+  "summary": null
+ },
+ "s20ba266b3a": {
+  "id": "s20ba266b3a",
+  "first_seen": "2026-11-03T17:10:54Z",
+  "last_seen": "2026-11-05T09:00:13Z",
+  "event_ids": [
+   "e2b1d66b9d4",
+   "eedf040d1d6",
+   "e62707037dd"
+  ],
+  "title": "Mercedes-AMG GT 4-Door Coupe first drive: Where tech and fun collide",
+  "keywords": [
+   "Buttons",
+   "Coupe",
+   "GT",
+   "interiors"
+  ],
+  "outlet_count": 2,
+  "summary": null
+ },
+ "s4d3826f5b6": {
+  "id": "s4d3826f5b6",
+  "first_seen": "2026-11-03T21:40:14Z",
+  "last_seen": "2026-11-05T09:47:01Z",
+  "event_ids": [
+   "e0fae185888",
+   "ebf84559160",
+   "efcbd1485d9",
+   "e991d077d0a"
+  ],
+  "title": "Met settles claim brought by Palestine activist ‘treated like a criminal’ during arrest",
+  "keywords": [
+   "activist",
+   "protesting",
+   "participation",
+   "incitement"
+  ],
+  "outlet_count": 2,
+  "summary": null
+ },
+ "s610d5c1fda": {
+  "id": "s610d5c1fda",
+  "first_seen": "2026-11-04T00:01:18Z",
+  "last_seen": "2026-11-05T07:28:53Z",
+  "event_ids": [
+   "ee7437a8afe",
+   "ecf4bfe637f",
+   "ecf4b5ec097"
+  ],
+  "title": "Centuries-old UK parliament risks ‘catastrophic failure’ over delayed revamp",
+  "keywords": [
+   "catastrophic",
+   "parliament",
+   "Centuries-old",
+   "Dame-style"
+  ],
+  "outlet_count": 4,
+  "summary": null
+ },
+ "s2edad0279f": {
+  "id": "s2edad0279f",
+  "first_seen": "2026-11-04T02:25:51Z",
+  "last_seen": "2026-11-05T04:16:25Z",
+  "event_ids": [
+   "e22f62b3a20",
+   "e7dbfc88ed2",
+   "ea77a5bebc6",
+   "e3c1bdee910"
+  ],
+  "title": "Keisha Lance Bottoms wins Georgia race, becomes first Black woman elected governor of US state",
+  "keywords": [
+   "Bottoms",
+   "Keisha",
+   "Lance",
+   "Black"
+  ],
+  "outlet_count": 8,
+  "summary": null
+ },
+ "sdd375ddf95": {
+  "id": "sdd375ddf95",
+  "first_seen": "2026-11-04T04:40:12Z",
+  "last_seen": "2026-11-05T07:08:10Z",
+  "event_ids": [
+   "ef96a5606c3",
+   "e213903f78d"
+  ],
+  "title": "Samsung retains top spots in global DRAM market in Q3",
+  "keywords": [
+   "sizes",
+   "spots",
+   "DRAM",
+   "retains"
+  ],
+  "outlet_count": 1,
+  "summary": null
+ },
+ "s4d1a29d818": {
+  "id": "s4d1a29d818",
+  "first_seen": "2026-11-04T09:41:30Z",
+  "last_seen": "2026-11-05T05:44:07Z",
+  "event_ids": [
+   "e6f8ba25929",
+   "e9864315274"
+  ],
+  "title": "Police 'aware' of allegation dog lost leg in incident involving alleged Helen Haines attacker",
+  "keywords": [
+   "attacker",
+   "Doppelganger",
+   "Gosling",
+   "Haines"
+  ],
+  "outlet_count": 1,
+  "summary": null
+ },
+ "s9a7a680299": {
+  "id": "s9a7a680299",
+  "first_seen": "2026-11-04T16:17:00Z",
+  "last_seen": "2026-11-05T07:28:34Z",
+  "event_ids": [
+   "eaa24cd4312",
+   "ec271afc6fc"
+  ],
+  "title": "(LEAD) Foreign ministry fails to take steps even after learning of job scam crimes in Cambodia: audit agency",
+  "keywords": [
+   "audit",
+   "femicide",
+   "Kosovo",
+   "learning"
+  ],
+  "outlet_count": 2,
+  "summary": null
+ },
+ "sa189edf154": {
+  "id": "sa189edf154",
+  "first_seen": "2026-11-04T18:35:13Z",
+  "last_seen": "2026-11-05T07:02:12Z",
+  "event_ids": [
+   "eea1023d3ba"
+  ],
+  "title": "Bob Dylan comes knockin’ on pope’s door as Leo welcomes legend to Vatican",
+  "keywords": [
+   "Dylan",
+   "Bob",
+   "knockin",
+   "legend"
+  ],
+  "outlet_count": 6,
+  "summary": null
+ },
+ "s6e1dc93991": {
+  "id": "s6e1dc93991",
+  "first_seen": "2026-11-04T22:58:29Z",
+  "last_seen": "2026-11-05T09:40:51Z",
+  "event_ids": [
+   "ea00fc290c8",
+   "eacf79d7b21"
+  ],
+  "title": "SM City Masinag’s rainwater treatment facility reinforces water sustainability",
+  "keywords": [
+   "Masinag",
+   "reinforces",
+   "SM",
+   "sustainability"
+  ],
+  "outlet_count": 2,
+  "summary": null
+ },
+ "sc9b2e882e5": {
+  "id": "sc9b2e882e5",
+  "first_seen": "2026-11-05T00:53:19Z",
+  "last_seen": "2026-11-05T08:50:23Z",
+  "event_ids": [
+   "e551e4581ff"
+  ],
+  "title": "Hubert Aiwanger, prominent German politician, found dead in Berlin hotel",
+  "keywords": [
+   "Berlin",
+   "hotel",
+   "Aiwanger",
+   "conservative"
+  ],
+  "outlet_count": 2,
+  "summary": null
+ },
+ "sd370e1a196": {
+  "id": "sd370e1a196",
+  "first_seen": "2026-11-05T00:59:22Z",
+  "last_seen": "2026-11-05T04:46:30Z",
+  "event_ids": [
+   "e6ba31dd027",
+   "eaa607275e5"
+  ],
+  "title": "Australia’s 188-year-old retailer David Jones enters administration, faces sale",
+  "keywords": [
+   "Jones",
+   "David",
+   "collapses",
+   "icon"
+  ],
+  "outlet_count": 3,
+  "summary": null
+ },
+ "s7c66007506": {
+  "id": "s7c66007506",
+  "first_seen": "2026-11-05T06:10:51Z",
+  "last_seen": "2026-11-05T10:23:18Z",
+  "event_ids": [
+   "e6aab4381b6",
+   "eb1557ae0a6"
+  ],
+  "title": "Malaysia Hindu rites row: live stream of Muslim youth’s repentance fuels fury",
+  "keywords": [
+   "fury",
+   "repentance",
+   "rites",
+   "stream"
+  ],
+  "outlet_count": 2,
+  "summary": null
+ },
+ "s051ab5ea88": {
+  "id": "s051ab5ea88",
+  "first_seen": "2026-11-05T07:25:36Z",
+  "last_seen": "2026-11-05T07:56:56Z",
+  "event_ids": [
+   "ef2ff56b96f",
+   "eaf47a222df"
+  ],
+  "title": "Father's secret children spark £461,000 inheritance battle; court awards sons £170,000",
+  "keywords": [
+   "daughters",
+   "delusions",
+   "Sons",
+   "father"
+  ],
+  "outlet_count": 1,
+  "summary": null
+ },
+ "sbc7a5db40b": {
+  "id": "sbc7a5db40b",
+  "first_seen": "2026-11-05T07:30:58Z",
+  "last_seen": "2026-11-05T09:50:00Z",
+  "event_ids": [
+   "e668096539b"
+  ],
+  "title": "Nintendo Switch 2 sales plunge 41% as price hikes and memory crunch bite",
+  "keywords": [
+   "Nintendo",
+   "crunch",
+   "switch",
+   "bite"
+  ],
+  "outlet_count": 2,
+  "summary": null
+ }
+}

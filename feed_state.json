@@ -1,0 +1,448 @@
+{
+ "https://abcnews.go.com/abcnews/internationalheadlines": {
+  "outlet": "ABC News",
+  "failures": 0,
+  "last_ok_at": "2026-12-05T10:49:14Z",
+  "etag": "W/\"UvAEZuRBbL/fmJ1H+uJzxg==\"",
+  "last_modified": null,
+  "last_item_count": 25
+ },
+ "https://allafrica.com/tools/headlines/rdf/latest/headlines.rdf": {
+  "outlet": "AllAfrica",
+  "failures": 0,
+  "last_ok_at": "2026-12-05T10:49:14Z",
+  "etag": null,
+  "last_modified": "Sat, 05 Dec 2026 10:45:00 GMT",
+  "last_item_count": 33,
+  "last_error": "ConnectError: All connection attempts failed",
+  "last_error_at": "2026-11-25T15:40:38Z"
+ },
+ "https://en.mercopress.com/rss/": {
+  "outlet": "MercoPress",
+  "failures": 0,
+  "last_ok_at": "2026-12-05T10:49:14Z",
+  "etag": null,
+  "last_modified": null,
+  "last_item_count": 10,
+  "last_error": "no items",
+  "last_error_at": "2026-11-14T14:12:20Z"
+ },
+ "https://en.yna.co.kr/RSS/news.xml": {
+  "outlet": "Yonhap",
+  "failures": 0,
+  "last_ok_at": "2026-12-05T10:49:14Z",
+  "etag": "1796467766357",
+  "last_modified": "Sat, 05 Dec 2026 10:48:50 GMT",
+  "last_item_count": 99
+ },
+ "https://feeds.arstechnica.com/arstechnica/index": {
+  "outlet": "Ars Technica",
+  "failures": 0,
+  "last_ok_at": "2026-12-05T10:49:14Z",
+  "etag": "\"40eeb32a36f069a6480085c169d4260a\"",
+  "last_modified": "Fri, 04 Dec 2026 22:53:15 GMT",
+  "last_item_count": 20
+ },
+ "https://feeds.bbci.co.uk/news/business/rss.xml": {
+  "outlet": "BBC News",
+  "failures": 0,
+  "last_ok_at": "2026-12-05T10:49:14Z",
+  "etag": null,
+  "last_modified": null,
+  "last_item_count": 54
+ },
+ "https://feeds.bbci.co.uk/news/health/rss.xml": {
+  "outlet": "BBC News",
+  "failures": 0,
+  "last_ok_at": "2026-12-05T10:49:14Z",
+  "etag": null,
+  "last_modified": null,
+  "last_item_count": 57
+ },
+ "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml": {
+  "outlet": "BBC News",
+  "failures": 0,
+  "last_ok_at": "2026-12-05T10:49:14Z",
+  "etag": null,
+  "last_modified": null,
+  "last_item_count": 42
+ },
+ "https://feeds.bbci.co.uk/news/technology/rss.xml": {
+  "outlet": "BBC News",
+  "failures": 0,
+  "last_ok_at": "2026-12-05T10:49:14Z",
+  "etag": null,
+  "last_modified": null,
+  "last_item_count": 21
+ },
+ "https://feeds.bbci.co.uk/news/world/rss.xml": {
+  "outlet": "BBC News",
+  "failures": 0,
+  "last_ok_at": "2026-12-05T10:49:14Z",
+  "etag": null,
+  "last_modified": null,
+  "last_item_count": 28
+ },
+ "https://feeds.npr.org/1004/rss.xml": {
+  "outlet": "NPR",
+  "failures": 0,
+  "last_ok_at": "2026-12-05T10:49:14Z",
+  "etag": null,
+  "last_modified": null,
+  "last_item_count": 10
+ },
+ "https://feeds.npr.org/1006/rss.xml": {
+  "outlet": "NPR",
+  "failures": 0,
+  "last_ok_at": "2026-12-05T10:49:14Z",
+  "etag": null,
+  "last_modified": null,
+  "last_item_count": 10
+ },
+ "https://feeds.npr.org/1007/rss.xml": {
+  "outlet": "NPR",
+  "failures": 0,
+  "last_ok_at": "2026-12-05T10:49:14Z",
+  "etag": null,
+  "last_modified": null,
+  "last_item_count": 10
+ },
+ "https://feeds.npr.org/1128/rss.xml": {
+  "outlet": "NPR",
+  "failures": 0,
+  "last_ok_at": "2026-12-05T10:49:14Z",
+  "etag": null,
+  "last_modified": null,
+  "last_item_count": 10
+ },
+ "https://feeds.skynews.com/feeds/rss/world.xml": {
+  "outlet": "Sky News",
+  "failures": 0,
+  "last_ok_at": "2026-12-05T10:49:14Z",
+  "etag": "W/\"36b10b33d2c647760f86a69783ed5f321d18c8fd8d5f3ca39f94c6fe686eb66a\"",
+  "last_modified": null,
+  "last_item_count": 10
+ },
+ "https://rss.dw.com/rdf/rss-en-bus": {
+  "outlet": "DW",
+  "failures": 0,
+  "last_ok_at": "2026-12-05T10:49:14Z",
+  "etag": null,
+  "last_modified": null,
+  "last_item_count": 20
+ },
+ "https://rss.dw.com/rdf/rss-en-world": {
+  "outlet": "DW",
+  "failures": 0,
+  "last_ok_at": "2026-12-05T10:49:14Z",
+  "etag": null,
+  "last_modified": null,
+  "last_item_count": 13
+ },
+ "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml": {
+  "outlet": "New York Times",
+  "failures": 0,
+  "last_ok_at": "2026-12-05T10:49:14Z",
+  "etag": null,
+  "last_modified": null,
+  "last_item_count": 50
+ },
+ "https://rss.nytimes.com/services/xml/rss/nyt/Health.xml": {
+  "outlet": "New York Times",
+  "failures": 0,
+  "last_ok_at": "2026-12-05T10:49:14Z",
+  "etag": null,
+  "last_modified": null,
+  "last_item_count": 20
+ },
+ "https://rss.nytimes.com/services/xml/rss/nyt/Science.xml": {
+  "outlet": "New York Times",
+  "failures": 0,
+  "last_ok_at": "2026-12-05T10:49:14Z",
+  "etag": null,
+  "last_modified": null,
+  "last_item_count": 21
+ },
+ "https://rss.nytimes.com/services/xml/rss/nyt/Technology.xml": {
+  "outlet": "New York Times",
+  "failures": 0,
+  "last_ok_at": "2026-12-05T10:49:14Z",
+  "etag": null,
+  "last_modified": null,
+  "last_item_count": 37
+ },
+ "https://rss.nytimes.com/services/xml/rss/nyt/World.xml": {
+  "outlet": "New York Times",
+  "failures": 0,
+  "last_ok_at": "2026-12-05T10:49:14Z",
+  "etag": null,
+  "last_modified": null,
+  "last_item_count": 58
+ },
+ "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms": {
+  "outlet": "Times of India",
+  "failures": 0,
+  "last_ok_at": "2026-12-05T10:49:14Z",
+  "etag": "\"0520acf748f8f3473b41f4d1e93d694f7-gzip\"",
+  "last_modified": "Sat, 05 Dec 2026 10:23:17 GMT",
+  "last_item_count": 20
+ },
+ "https://www.abc.net.au/news/feed/51120/rss.xml": {
+  "outlet": "ABC Australia",
+  "failures": 0,
+  "last_ok_at": "2026-12-05T10:49:14Z",
+  "etag": "\"12u7b7tlbmi1ts3\"",
+  "last_modified": null,
+  "last_item_count": 25
+ },
+ "https://www.aljazeera.com/xml/rss/all.xml": {
+  "outlet": "Al Jazeera",
+  "failures": 0,
+  "last_ok_at": "2026-12-05T10:49:14Z",
+  "etag": "W/\"af0716913c3bbb76fc1dd5e46c0c7a1c\"",
+  "last_modified": "Sat, 05 Dec 2026 10:36:03 GMT",
+  "last_item_count": 25
+ },
+ "https://www.arabnews.com/rss.xml": {
+  "outlet": "Arab News",
+  "failures": 8,
+  "last_error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.arabnews.com/rss.xml'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
+  "last_error_at": "2026-12-05T10:49:14Z",
+  "last_ok_at": "2026-11-30T11:42:59Z",
+  "etag": null,
+  "last_modified": "Mon, 30 Nov 2026 11:41:01 GMT",
+  "last_item_count": 50
+ },
+ "https://www.batimes.com.ar/feed": {
+  "outlet": "Buenos Aires Times",
+  "failures": 0,
+  "last_ok_at": "2026-12-05T10:49:14Z",
+  "etag": "\"4b3a24f39f94bc68891ae603daf8b148-gzip\"",
+  "last_modified": null,
+  "last_item_count": 100
+ },
+ "https://www.cbsnews.com/latest/rss/world": {
+  "outlet": "CBS News",
+  "failures": 0,
+  "last_ok_at": "2026-12-05T10:49:14Z",
+  "etag": null,
+  "last_modified": "Sat, 05 Dec 2026 10:44:52 GMT",
+  "last_item_count": 30
+ },
+ "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml&category=6311": {
+  "outlet": "CNA",
+  "failures": 0,
+  "last_ok_at": "2026-12-05T10:49:14Z",
+  "etag": "\"1796467599\"",
+  "last_modified": "Sat, 05 Dec 2026 10:46:39 GMT",
+  "last_item_count": 20
+ },
+ "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml&category=6511": {
+  "outlet": "CNA",
+  "failures": 0,
+  "last_ok_at": "2026-12-05T10:49:14Z",
+  "etag": "\"1796467286\"",
+  "last_modified": "Sat, 05 Dec 2026 10:41:26 GMT",
+  "last_item_count": 20
+ },
+ "https://www.cnbc.com/id/10001147/device/rss/rss.html": {
+  "outlet": "CNBC",
+  "failures": 0,
+  "last_ok_at": "2026-12-05T10:49:14Z",
+  "etag": null,
+  "last_modified": null,
+  "last_item_count": 30
+ },
+ "https://www.cnbc.com/id/100727362/device/rss/rss.html": {
+  "outlet": "CNBC",
+  "failures": 0,
+  "last_ok_at": "2026-12-05T10:49:14Z",
+  "etag": null,
+  "last_modified": null,
+  "last_item_count": 30
+ },
+ "https://www.dailymaverick.co.za/dmrss/": {
+  "outlet": "Daily Maverick",
+  "failures": 0,
+  "last_ok_at": "2026-12-05T10:49:14Z",
+  "etag": null,
+  "last_modified": "Sat, 05 Dec 2026 10:46:47 GMT",
+  "last_item_count": 51
+ },
+ "https://www.dawn.com/feeds/world": {
+  "outlet": "Dawn",
+  "failures": 0,
+  "last_ok_at": "2026-12-05T10:49:14Z",
+  "etag": null,
+  "last_modified": "Sat, 05 Dec 2026 10:48:19 GMT",
+  "last_item_count": 30,
+  "last_error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.dawn.com/feeds/world'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
+  "last_error_at": "2026-11-30T11:42:59Z"
+ },
+ "https://www.euronews.com/rss?format=mrss&level=theme&name=news": {
+  "outlet": "Euronews",
+  "failures": 0,
+  "last_ok_at": "2026-12-05T10:49:14Z",
+  "etag": "\"77d0434d1bf6dbf0f6b7e5d5f4fa9600-gzip\"",
+  "last_modified": "Sat, 05 Dec 2026 10:00:55 GMT",
+  "last_item_count": 50
+ },
+ "https://www.france24.com/en/business-tech/rss": {
+  "outlet": "France 24",
+  "failures": 0,
+  "last_ok_at": "2026-12-05T10:49:14Z",
+  "etag": null,
+  "last_modified": null,
+  "last_item_count": 30,
+  "last_error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.france24.com/en/business-tech/rss'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
+  "last_error_at": "2026-11-30T11:42:59Z"
+ },
+ "https://www.france24.com/en/rss": {
+  "outlet": "France 24",
+  "failures": 0,
+  "last_ok_at": "2026-12-05T10:49:14Z",
+  "etag": null,
+  "last_modified": null,
+  "last_item_count": 24,
+  "last_error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.france24.com/en/rss'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
+  "last_error_at": "2026-11-30T11:42:59Z"
+ },
+ "https://www.japantimes.co.jp/feed/": {
+  "outlet": "The Japan Times",
+  "failures": 0,
+  "last_ok_at": "2026-12-05T10:49:14Z",
+  "etag": null,
+  "last_modified": null,
+  "last_item_count": 30
+ },
+ "https://www.middleeasteye.net/rss": {
+  "outlet": "Middle East Eye",
+  "failures": 0,
+  "last_ok_at": "2026-12-05T10:49:14Z",
+  "etag": "W/\"1796466675\"",
+  "last_modified": "Sat, 05 Dec 2026 10:31:15 GMT",
+  "last_item_count": 20
+ },
+ "https://www.newscientist.com/feed/home/": {
+  "outlet": "New Scientist",
+  "failures": 0,
+  "last_ok_at": "2026-12-05T10:49:14Z",
+  "etag": "W/\"cf100ec47aa7dcdbc1cd4ae7d548ff51\"",
+  "last_modified": "Fri, 04 Dec 2026 18:31:09 GMT",
+  "last_item_count": 10
+ },
+ "https://www.premiumtimesng.com/feed": {
+  "outlet": "Premium Times",
+  "failures": 0,
+  "last_ok_at": "2026-12-05T10:49:14Z",
+  "etag": "W/\"d83f92a098917d6c3d6c478ed6126793\"",
+  "last_modified": "Sat, 05 Dec 2026 10:25:57 GMT",
+  "last_item_count": 15
+ },
+ "https://www.rappler.com/feed/": {
+  "outlet": "Rappler",
+  "failures": 0,
+  "last_ok_at": "2026-12-05T10:49:14Z",
+  "etag": "\"8bb491a1842574fb4cdd29b0dd63918e\"",
+  "last_modified": "Sat, 05 Dec 2026 09:09:57 GMT",
+  "last_item_count": 10
+ },
+ "https://www.rfi.fr/en/rss": {
+  "outlet": "RFI",
+  "failures": 0,
+  "last_ok_at": "2026-12-05T10:49:14Z",
+  "etag": null,
+  "last_modified": null,
+  "last_item_count": 22,
+  "last_error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.rfi.fr/en/rss'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
+  "last_error_at": "2026-11-30T11:42:59Z"
+ },
+ "https://www.scmp.com/rss/91/feed": {
+  "outlet": "South China Morning Post",
+  "failures": 0,
+  "last_ok_at": "2026-12-05T10:49:14Z",
+  "etag": null,
+  "last_modified": "Sat, 05 Dec 2026 10:45:13 GMT",
+  "last_item_count": 50,
+  "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://www.scmp.com/rss/91/feed/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
+  "last_error_at": "2026-11-15T11:01:43Z"
+ },
+ "https://www.scmp.com/rss/92/feed": {
+  "outlet": "South China Morning Post",
+  "failures": 0,
+  "last_ok_at": "2026-12-05T10:49:14Z",
+  "etag": null,
+  "last_modified": "Sat, 05 Dec 2026 07:48:14 GMT",
+  "last_item_count": 50
+ },
+ "https://www.statnews.com/feed/": {
+  "outlet": "STAT",
+  "failures": 0,
+  "last_ok_at": "2026-12-05T10:49:14Z",
+  "etag": "W/\"75b9e13638abd6c15d03dfd32e9442e7\"",
+  "last_modified": "Fri, 04 Dec 2026 21:40:42 GMT",
+  "last_item_count": 20
+ },
+ "https://www.straitstimes.com/news/world/rss.xml": {
+  "outlet": "The Straits Times",
+  "failures": 0,
+  "last_ok_at": "2026-12-05T10:49:14Z",
+  "etag": "W/\"9731-tqhJvU1VS6Lz1MpTy1FUVD5Qw+M\"",
+  "last_modified": null,
+  "last_item_count": 50
+ },
+ "https://www.theguardian.com/business/rss": {
+  "outlet": "The Guardian",
+  "failures": 0,
+  "last_ok_at": "2026-12-05T10:49:14Z",
+  "etag": "W/\"hash-8683130758565605743\"",
+  "last_modified": null,
+  "last_item_count": 20
+ },
+ "https://www.theguardian.com/science/rss": {
+  "outlet": "The Guardian",
+  "failures": 0,
+  "last_ok_at": "2026-12-05T10:49:14Z",
+  "etag": "W/\"hash-7628171831262148153\"",
+  "last_modified": null,
+  "last_item_count": 26
+ },
+ "https://www.theguardian.com/technology/rss": {
+  "outlet": "The Guardian",
+  "failures": 0,
+  "last_ok_at": "2026-12-05T10:49:14Z",
+  "etag": "W/\"hash-4289877523931010565\"",
+  "last_modified": null,
+  "last_item_count": 36
+ },
+ "https://www.theguardian.com/world/rss": {
+  "outlet": "The Guardian",
+  "failures": 0,
+  "last_ok_at": "2026-12-05T10:49:14Z",
+  "etag": "W/\"hash-4194253302566591127\"",
+  "last_modified": null,
+  "last_item_count": 45
+ },
+ "https://www.thehindu.com/business/feeder/default.rss": {
+  "outlet": "The Hindu",
+  "failures": 0,
+  "last_ok_at": "2026-12-05T10:49:14Z",
+  "etag": null,
+  "last_modified": "Sat, 05 Dec 2026 07:29:17 GMT",
+  "last_item_count": 60
+ },
+ "https://www.thehindu.com/news/international/feeder/default.rss": {
+  "outlet": "The Hindu",
+  "failures": 0,
+  "last_ok_at": "2026-12-05T10:49:14Z",
+  "etag": null,
+  "last_modified": "Sat, 05 Dec 2026 09:19:21 GMT",
+  "last_item_count": 60
+ },
+ "https://www.timesofisrael.com/feed/": {
+  "outlet": "Times of Israel",
+  "failures": 116,
+  "last_error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.timesofisrael.com/feed/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
+  "last_error_at": "2026-12-05T10:49:14Z"
+ }
+}

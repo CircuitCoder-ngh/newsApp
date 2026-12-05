@@ -1,0 +1,29 @@
+{
+ "e7eba885b10": {
+  "id": "e7eba885b10",
+  "story_id": "sb1b9e1533a",
+  "first_seen": "2026-12-01T04:15:56Z",
+  "last_seen": "2026-12-01T17:34:07Z",
+  "topic": "business",
+  "headline": "Commercial LPG prices hiked ₹20 per cylinder, ATF slashed ₹23.58 per litre",
+  "blurb": "The price of a 5-kg Free Trade LPG cylinder has been increased by ₹5, taking the revised price in Delhi to ₹787 per cylinder from December 1",
+  "headline_article_id": "97fdc1609df14dfb",
+  "articles": [
+   {
+    "id": "ce66bcf2a350d842",
+    "url": "https://www.thehindu.com/business/Industry/commercial-lpg-prices-hiked-by-around-10-per-cylinder/article71652063.ece",
+    "outlet": "The Hindu",
+    "title": "Commercial LPG prices hiked ₹10/cylinder; ATF hiked ₹1.37/litre",
+    "published_at": "2026-12-01T04:15:56Z"
+   },
+   {
+    "id": "97fdc1609df14dfb",
+    "url": "https://www.thehindu.com/business/Economy/commercial-lpg-prices-hiked-aviation-fuel-rates-cut-from-december-1/article71763743.ece",
+    "outlet": "The Hindu",
+    "title": "Commercial LPG prices hiked ₹20 per cylinder, ATF slashed ₹23.58 per litre",
+    "published_at": "2026-12-01T17:34:07Z"
+   }
+  ],
+  "summary": null
+ }
+}
